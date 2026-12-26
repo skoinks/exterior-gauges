@@ -13,6 +13,8 @@
   Western Star 4964. They show a usual value while the engine runs. Clocks show the game's time of day on five: Land Rover Defender 90, Derry
   Longhorn 4520, Freightliner M916A1, International Paystar 5070 and Royal BM17. A stray needle no longer covers the Pacific P16's hour meter.
   With both mods installed this one does it, and the option in Overdue Maintenance is grayed out.
+- Fixed: outside, the speedometer needle of 14 trucks stopped at the dial's first number, up to 20, when the truck stood still. It rests below it
+  now, as in the cab.
 - With Next Gen gauges, the six trucks above with working air gauges have their own air gauge outside instead of a borrowed one.
 - Scouts from other mods whose dials can't be read get a scout's dials: up to 6000 revs, or 4000 with a tank of 120 liters or more. They got the
   Kenworth 963's, which end at 3000.

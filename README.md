@@ -19,6 +19,14 @@ It was called Exterior Gauges before version 1.2.
   that never moved work on six trucks, and the clocks of five show the game's time of day.
 - The dials are hidden in the cab, in menus and while you use a crane.
 
+The TUZ 108 Warthog starts: battery, handbrake, glow plug, headlights, then the diff lock.
+
+![A dash with working warning lamps in the outside view](images/lamps_outside.gif)
+
+The same in the cab, here in the Don 71.
+
+![The Don 71's dash in the cab with working warning lamps](images/lamps_cab.gif)
+
 ![Driving a Pacific P16 with its dials on the screen](images/driving.gif)
 
 Trucks with a whole instrument cluster show all of it.
