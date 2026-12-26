@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3
+
+- The newest loader (Sideloader 1.23).
+
 ## 1.2
 
 - The mod is now called Gauges Overhaul. It installs over Exterior Gauges and keeps your settings.
