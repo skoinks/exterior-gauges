@@ -2,6 +2,7 @@
 
 ## 1.2
 
+- The mod is now called Gauges Overhaul. It installs over Exterior Gauges and keeps your settings.
 - New: working warning lamps, distance counters and hour counters on the dash, in the cab and outside. 108 of the 120 trucks have some.
   The lamps are the ones the truck has: none are added. You can switch them off with Dash lamps and counters.
 - New: Distance counter. A truck without a counter of its own gets one under the gear, in kilometers or miles. Some heavy machines get an hour
@@ -11,8 +12,8 @@
   Air, oil and air filter gauges that never moved work on six: both GMCs, the Chevrolet Kodiak C70, CAT CT680, Ford CLT9000 and White
   Western Star 4964. They show a usual value while the engine runs. Clocks show the game's time of day on five: Land Rover Defender 90, Derry
   Longhorn 4520, Freightliner M916A1, International Paystar 5070 and Royal BM17. A stray needle no longer covers the Pacific P16's hour meter.
-- With Next Gen gauges, these six trucks have their own air gauge outside instead of a borrowed one.
   With both mods installed this one does it, and the option in Overdue Maintenance is grayed out.
+- With Next Gen gauges, the six trucks above with working air gauges have their own air gauge outside instead of a borrowed one.
 - Scouts from other mods whose dials can't be read get a scout's dials: up to 6000 revs, or 4000 with a tank of 120 liters or more. They got the
   Kenworth 963's, which end at 3000.
 

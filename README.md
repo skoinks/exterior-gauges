@@ -1,8 +1,9 @@
-# Exterior Gauges
+# Gauges Overhaul
 
-![Exterior Gauges](images/banner.png)
+![Gauges Overhaul](images/banner.png)
 
 Shows your truck's own speedometer and rev counter on the screen while you drive in the outside view. Your game files are not changed.
+It was called Exterior Gauges before version 1.2.
 
 ![Speedometers and rev counters of many trucks, with moving needles](images/dials.gif)
 
@@ -46,15 +47,15 @@ They are under **MODS**, in the main menu or the in-game Settings.
 
 | Setting | Default | What it does |
 |---|---|---|
-| Exterior Gauges size | 100% | How big the dials are, up to 200% |
+| Gauges Overhaul size | 100% | How big the dials are, up to 200% |
 | Gear indicator | On | Shows the gear between the gauges |
 | Next Gen gauges | Off | Adds the other gauges. On only with Next Gen Gameplay |
 | Only its own gauges | Off | Shows only the gauges the truck has in its own cab, and nothing from other trucks |
 | Dash lamps and counters | On | Makes the warning lamps and counters on the dash work, in the cab and outside. |
 | Distance counter | On | Shows a distance or hour counter under the gear for a truck without its own |
 | Cab gauge fix | On | Speedometers in the cab show the right speed, air and oil gauges that never moved work, and clocks show the game's time. Takes a restart to change. If you also have Overdue Maintenance, its own Speedometer fix is grayed out while this is on |
-| Exterior Gauges X | 50 | How far across the screen: 0 is the left edge, 100 the right |
-| Exterior Gauges Y | 92 | How far down the screen: 0 is the top, 100 the bottom |
+| Gauges Overhaul X | 50 | How far across the screen: 0 is the left edge, 100 the right |
+| Gauges Overhaul Y | 92 | How far down the screen: 0 is the top, 100 the bottom |
 
 ## Requirements
 

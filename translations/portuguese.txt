@@ -177,21 +177,21 @@ Requer “Dano por redução errada” ativado.
 Not used with Hold brake to reverse on.
 Não é usado com “Segurar freio para dar ré” ativado.
 
-[core 46]
-Exterior Gauges does this. Its own Cab gauge fix is on.
-O Exterior Gauges faz isso. A opção “Correção do painel” dele está ligada.
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+O Gauges Overhaul faz isso. A opção “Correção do painel” dele está ligada.
 
-[exterior_gauges 1]
-Exterior Gauges
-Exterior Gauges
+[exterior_gauges 29]
+Gauges Overhaul
+Gauges Overhaul
 
 [exterior_gauges 17]
 Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials borrows another truck's.
 Mostra na tela o velocímetro e o conta-giros do próprio veículo na visão externa. Um veículo de outro mod também mostra os seus. Um sem mostradores usa os de outro veículo.
 
-[exterior_gauges 3]
-Exterior Gauges size
-Tamanho do Exterior Gauges
+[exterior_gauges 30]
+Gauges Overhaul size
+Tamanho do Gauges Overhaul
 
 [exterior_gauges 4]
 How big the dials are.
@@ -245,26 +245,26 @@ Correção do painel
 In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
 Na cabine: os velocímetros mostram a velocidade certa em 75 veículos, em 6 funcionam os manômetros de ar e de óleo que nunca se mexiam, e em 5 os relógios mostram a hora do jogo. Só muda depois de reiniciar o jogo.
 
-[exterior_gauges 11]
-Exterior Gauges X
-Exterior Gauges X
+[exterior_gauges 31]
+Gauges Overhaul X
+Gauges Overhaul X
 
 [exterior_gauges 12]
 How far across the screen the dials are: 0 is the left edge and 100 is the right.
 Posição horizontal dos mostradores na tela: 0 é a borda esquerda e 100 é a direita.
 
-[exterior_gauges 13]
-Exterior Gauges Y
-Exterior Gauges Y
+[exterior_gauges 32]
+Gauges Overhaul Y
+Gauges Overhaul Y
 
 [exterior_gauges 14]
 How far down the screen the dials are: 0 is the top and 100 is the bottom.
 Posição vertical dos mostradores na tela: 0 é o topo e 100 é a parte de baixo.
 
-[exterior_gauges 15]
-Exterior Gauges: making the pictures. This happens once and can take some minutes
-Exterior Gauges: criando as imagens. Isso acontece uma única vez e pode levar alguns minutos
+[exterior_gauges 33]
+Gauges Overhaul: making the pictures. This happens once and can take some minutes
+Gauges Overhaul: criando as imagens. Isso acontece uma única vez e pode levar alguns minutos
 
-[exterior_gauges 16]
-Exterior Gauges: some pictures are missing. sr_dials.log in Documents\My Games\SnowRunner says why
-Exterior Gauges: faltam algumas imagens. O motivo está em sr_dials.log, em Documents/My Games/SnowRunner
+[exterior_gauges 34]
+Gauges Overhaul: some pictures are missing. sr_dials.log in Documents\My Games\SnowRunner says why
+Gauges Overhaul: faltam algumas imagens. O motivo está em sr_dials.log, em Documents/My Games/SnowRunner
