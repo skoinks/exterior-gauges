@@ -1,0 +1,107 @@
+# Exterior Gauges
+
+![Exterior Gauges](images/banner.png)
+
+Shows your truck's own speedometer and rev counter on the screen while you drive in the outside view. Your game files are not changed.
+
+![Speedometers and rev counters of many trucks, with moving needles](images/dials.gif)
+
+- All 120 trucks in the game have the dials from their own cab, with moving needles. If a truck has no speedometer or rev counter, it gets one
+  from a similar truck.
+- Many speedometers in the game are wrong. These show the real speed.
+- The gear is shown between the dials.
+- Trucks from other mods show their own dials too, if they have any that can be read. If not, they get the Kenworth 963's.
+- The dials are hidden in the cab, in menus and while you use a crane.
+
+![Driving a Pacific P16 with its dials on the screen](images/driving.gif)
+
+Trucks with a whole instrument cluster show all of it.
+
+![Instrument clusters of thirteen trucks, with moving needles](images/clusters.gif)
+
+| | |
+|---|---|
+| ![Khan Lo4F](images/khan_lo4f.jpg) | ![Chevrolet CK1500](images/ck1500.jpg) |
+| ![International Fleetstar F2070A](images/fleetstar.jpg) | ![Ford F750](images/f750.jpg) |
+
+## With other mods
+
+- **Next Gen Gameplay:** adds gauges for fuel, brake air, water temperature, oil temperature and boost, also from
+  the truck's own cab where it has them. You can hide that mod's own gauges in its F2 menu. Scouts only get a brake air gauge if there is one
+  in their cab.
+- **[Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul):** the rev counter and the gear follow its gearbox. Use version 1.20 or newer.
+
+| The two main dials, gear indicator off | With Next Gen Gameplay |
+|---|---|
+| ![Kenworth 963 with a speedometer and a rev counter](images/kenworth_basic.jpg) | ![The same truck with fuel, brake air, water temperature and boost gauges and the gear](images/kenworth_all.jpg) |
+
+## Settings
+
+They are under **MODS**, in the main menu or the in-game Settings.
+
+| Setting | Default | What it does |
+|---|---|---|
+| Exterior Gauges size | 100% | How big the dials are, up to 200% |
+| Gear indicator | On | Shows the gear between the gauges |
+| Next Gen gauges | On | Adds the other gauges with Next Gen Gameplay |
+| Only its own gauges | Off | Shows only the gauges the truck has in its own cab, and nothing from other trucks |
+| Exterior Gauges X | 50 | How far across the screen: 0 is the left edge, 100 the right |
+| Exterior Gauges Y | 92 | How far down the screen: 0 is the top, 100 the bottom |
+
+## Requirements
+
+- SnowRunner on PC. Tested on the Steam version.
+- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
+
+Sideloader, the mod loader, is included.
+
+## Install
+
+1. Close the game.
+2. Download the zip from Releases.
+3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
+4. Start the game.
+
+**The first start:** the mod makes the pictures of the dials from your own game files, about 40 MB. It does this in the background and can take
+some minutes. You can play meanwhile, and a line at the bottom of the screen says so if your truck's dials aren't ready. It happens again only
+after a game update or a new version of the mod. New truck mods are added at the next start.
+
+On Linux or a Steam Deck, Proton doesn't load `dinput8.dll` by itself. In Steam, set the game's launch options to:
+
+```
+WINEDLLOVERRIDES="dinput8=n,b" %command%
+```
+
+To update, copy the new `scripts` folder over the old one.
+
+`srloader.asi` is the same file in all my mods, so replace the one you have. The newest version is always on the
+[Sideloader page](https://github.com/skoinks/sideloader/releases/latest).
+
+To uninstall, delete `scripts\srmods\exterior_gauges.srmod`, `scripts\sr_dials.asi` and the folder
+`Documents\My Games\SnowRunner\Media\Mods\sr_dash`. If you have no other Sideloader mods, delete `scripts\srloader.asi` too.
+
+## Known limits
+
+- The speedometer of a truck from another mod is as right or wrong as the one in its cab.
+- Volts, amps and oil pressure have no gauges of their own, because the game has no real values for them.
+- Co-op is untested.
+
+## Problems
+
+- **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in
+  `Sources\Bin\scripts`.
+- **No dials, or some are missing:** check that `sr_dials.asi` is in `Sources\Bin\scripts` too. If it is, `sr_dials.log` says what went wrong.
+
+Report problems in Issues and attach `srloader.log` and `sr_dials.log` from `Documents\My Games\SnowRunner`.
+
+## My other mods
+
+- [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
+- [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance): QoL and bugfix pack for SnowRunner
+- [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
+- [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
+- [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
+
+## Terms
+
+Free to use. Please don't reupload or modify it. The source code is not included.
