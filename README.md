@@ -26,12 +26,12 @@ Trucks with a whole instrument cluster show all of it.
 
 ## With other mods
 
-- **Next Gen Gameplay:** adds gauges for fuel, brake air, water temperature, oil temperature and boost, also from
+- **Next Gen Gameplay:** switch on **Next Gen gauges** in MODS. It adds gauges for fuel, brake air, water temperature, oil temperature and boost, also from
   the truck's own cab where it has them. You can hide that mod's own gauges in its F2 menu. Scouts only get a brake air gauge if there is one
   in their cab.
 - **[Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul):** the rev counter and the gear follow its gearbox. Use version 1.20 or newer.
 
-| The two main dials, gear indicator off | With Next Gen Gameplay |
+| The two main dials, gear indicator off | With Next Gen Gameplay and Next Gen gauges on |
 |---|---|
 | ![Kenworth 963 with a speedometer and a rev counter](images/kenworth_basic.jpg) | ![The same truck with fuel, brake air, water temperature and boost gauges and the gear](images/kenworth_all.jpg) |
 
@@ -43,7 +43,7 @@ They are under **MODS**, in the main menu or the in-game Settings.
 |---|---|---|
 | Exterior Gauges size | 100% | How big the dials are, up to 200% |
 | Gear indicator | On | Shows the gear between the gauges |
-| Next Gen gauges | On | Adds the other gauges with Next Gen Gameplay |
+| Next Gen gauges | Off | Adds the other gauges. On only with Next Gen Gameplay |
 | Only its own gauges | Off | Shows only the gauges the truck has in its own cab, and nothing from other trucks |
 | Exterior Gauges X | 50 | How far across the screen: 0 is the left edge, 100 the right |
 | Exterior Gauges Y | 92 | How far down the screen: 0 is the top, 100 the bottom |
