@@ -1,0 +1,242 @@
+Korean. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+메인 메뉴의 '모드'에서만 변경할 수 있습니다.
+
+[core 2]
+Press a key
+키를 누르세요
+
+[core 3]
+or
+또는
+
+[core 4]
+D-pad up
+방향 패드 위
+
+[core 5]
+D-pad down
+방향 패드 아래
+
+[core 6]
+D-pad left
+방향 패드 왼쪽
+
+[core 7]
+D-pad right
+방향 패드 오른쪽
+
+[core 8]
+left stick
+왼쪽 스틱
+
+[core 9]
+right stick
+오른쪽 스틱
+
+[core 10]
+Cross
+X 버튼
+
+[core 11]
+Circle
+동그라미 버튼
+
+[core 12]
+Square
+네모 버튼
+
+[core 13]
+Triangle
+세모 버튼
+
+[core 14]
+The same key is also {1}.
+같은 키가 '{1}'에도 사용됩니다.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+왼쪽과 오른쪽으로 키보드나 컨트롤러를 고른 뒤 눌러서 변경합니다.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+키보드: 새 키를 누르세요. Esc는 기존 키 유지, Delete는 기본값 복원, Backspace는 지정 해제입니다.
+
+[core 17]
+To change the controller button
+컨트롤러 버튼 변경:
+
+[core 18]
+Press a button
+버튼을 누르세요
+
+[core 19]
+Keyboard
+키보드
+
+[core 20]
+Controller
+컨트롤러
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+설치된 모드가 없습니다. .srmod 파일을 scripts/srmods 폴더에 넣고 게임을 재시작하세요.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+새 버튼을 누르세요. 두 개를 함께 쓰려면 첫 번째를 누른 채 두 번째를 누르세요. 기다리면 기존 버튼이 유지됩니다. 이 줄에서 왼쪽을 길게 누르면 기본값으로 돌아가고, 오른쪽을 길게 누르면 지정이 해제됩니다.
+
+[core 23]
+The same controller button is also {1}.
+같은 컨트롤러 버튼이 '{1}'에도 사용됩니다.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+트럭 밖에서만 작동하므로 운전 중에 다른 기능을 하는 버튼도 쓸 수 있습니다.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+버튼을 단독으로 지정하면 운전 중에는 그 버튼의 원래 기능이 작동하지 않습니다.
+
+[core 26]
+Can't use {1}
+사용할 수 없음: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+'{1}'에 오류가 발생해 다시 불러올 때까지 꺼집니다
+
+[core 28]
+type
+입력
+
+[core 29]
+delete
+지우기
+
+[core 30]
+space
+띄어쓰기
+
+[core 31]
+capital
+대문자
+
+[core 32]
+done
+완료
+
+[core 33]
+cancel
+취소
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+지원이 켜져 있는 동안에는 Next Gen Gameplay가 이 기능을 맡습니다.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+'Next Gen Gameplay 지원'이 켜져 있으면 사용되지 않습니다.
+
+[core 36]
+Needs Clutch on.
+'클러치'를 켜야 합니다.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+'클러치' 또는 'Next Gen Gameplay 지원'을 켜야 합니다.
+
+[core 38]
+Needs Stall in high gears on.
+'고단 기어에서 시동 꺼짐'을 켜야 합니다.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+'클러치'가 꺼져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+'Next Gen Gameplay 지원'이 켜져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 41]
+Not used with the Automatic shift pattern.
+변속 패턴이 '자동'이면 사용되지 않습니다.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+변속 패턴이 '자동'이고 'Next Gen Gameplay 지원'이 켜져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 43]
+Needs Money shift damage on.
+'과회전 변속 손상'을 켜야 합니다.
+
+[core 44]
+Not used with Hold brake to reverse on.
+'브레이크를 길게 눌러 후진'이 켜져 있으면 사용되지 않습니다.
+
+[exterior_gauges 1]
+Exterior Gauges
+Exterior Gauges
+
+[exterior_gauges 2]
+Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials gets those of the Kenworth 963.
+외부 시점 화면에 트럭 고유의 속도계와 회전계를 표시합니다. 다른 모드의 트럭도 고유의 계기를 표시합니다. 계기가 없는 트럭에는 Kenworth 963의 계기를 씁니다.
+
+[exterior_gauges 3]
+Exterior Gauges size
+Exterior Gauges 크기
+
+[exterior_gauges 4]
+How big the dials are.
+계기의 크기입니다.
+
+[exterior_gauges 5]
+Gear indicator
+기어 표시
+
+[exterior_gauges 6]
+Shows the gear between the gauges.
+계기 사이에 기어를 표시합니다.
+
+[exterior_gauges 7]
+Next Gen gauges
+Next Gen 계기
+
+[exterior_gauges 8]
+With Next Gen Gameplay this adds fuel and brake air and water and oil temperature and turbo pressure and the gear. You can hide that mod's own gauges in its F2 menu.
+Next Gen Gameplay를 쓰면 연료, 브레이크 공기압, 수온, 유온, 터보 압력, 기어를 추가로 표시합니다. 그 모드의 계기는 F2 메뉴에서 숨길 수 있습니다.
+
+[exterior_gauges 9]
+Only its own gauges
+고유 계기만
+
+[exterior_gauges 10]
+Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
+트럭의 운전석에 있는 계기만 표시합니다. 회전계가 없는 트럭에는 회전계가 나오지 않습니다. 끄면 없는 계기를 다른 트럭의 것으로 채웁니다.
+
+[exterior_gauges 11]
+Exterior Gauges X
+Exterior Gauges X
+
+[exterior_gauges 12]
+How far across the screen the dials are: 0 is the left edge and 100 is the right.
+계기의 가로 위치입니다. 0은 왼쪽 끝, 100은 오른쪽 끝입니다.
+
+[exterior_gauges 13]
+Exterior Gauges Y
+Exterior Gauges Y
+
+[exterior_gauges 14]
+How far down the screen the dials are: 0 is the top and 100 is the bottom.
+계기의 세로 위치입니다. 0은 맨 위, 100은 맨 아래입니다.
+
+[exterior_gauges 15]
+Exterior Gauges: making the pictures. This happens once and can take some minutes
+Exterior Gauges: 이미지를 만드는 중입니다. 처음 한 번만 하며 몇 분 걸릴 수 있습니다
+
+[exterior_gauges 16]
+Exterior Gauges: some pictures are missing. sr_dials.log in Documents\My Games\SnowRunner says why
+Exterior Gauges: 일부 이미지가 없습니다. 이유는 Documents/My Games/SnowRunner의 sr_dials.log에 있습니다

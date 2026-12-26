@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1
+
+- New: the mod follows the game's language, with 11 translations next to English. They're made by AI, and corrections are welcome.
+- The rev counter needle reacts faster with Next Gen Gameplay or Gearbox Overhaul. It was up to 0.6 seconds behind.
+
 ## 1.0.2
 
 - Fixed: needles without a dial behind them when another mod changes the game's own trucks. A truck whose gauges are unchanged keeps them. The

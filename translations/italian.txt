@@ -1,0 +1,242 @@
+Italian. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Si può cambiare solo nel menu principale, in MODS.
+
+[core 2]
+Press a key
+Premi un tasto
+
+[core 3]
+or
+o
+
+[core 4]
+D-pad up
+D-pad su
+
+[core 5]
+D-pad down
+D-pad giù
+
+[core 6]
+D-pad left
+D-pad sinistra
+
+[core 7]
+D-pad right
+D-pad destra
+
+[core 8]
+left stick
+stick sinistro
+
+[core 9]
+right stick
+stick destro
+
+[core 10]
+Cross
+Croce
+
+[core 11]
+Circle
+Cerchio
+
+[core 12]
+Square
+Quadrato
+
+[core 13]
+Triangle
+Triangolo
+
+[core 14]
+The same key is also {1}.
+Lo stesso tasto è usato anche per: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Sinistra e destra scelgono la tastiera o il controller. Poi premi per cambiare.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Tastiera: premi il nuovo tasto. Esc mantiene il vecchio. Delete ripristina l'originale. Backspace lo lascia vuoto.
+
+[core 17]
+To change the controller button
+Per cambiare il pulsante del controller,
+
+[core 18]
+Press a button
+Premi un pulsante
+
+[core 19]
+Keyboard
+Tastiera
+
+[core 20]
+Controller
+Controller
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Nessuna mod installata. Metti i file .srmod nella cartella scripts/srmods e riavvia il gioco.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+premi il nuovo. Per usarne due insieme, tieni premuto il primo e premi il secondo. Aspetta per mantenere il vecchio. Su questa riga tieni premuto sinistra per l'originale o destra per nessuno.
+
+[core 23]
+The same controller button is also {1}.
+Lo stesso pulsante del controller è usato anche per: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Funziona solo fuori dal camion, quindi può essere un pulsante che fa altro mentre guidi.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Un pulsante da solo smette di fare ciò che fa nel gioco mentre guidi.
+
+[core 26]
+Can't use {1}
+Non puoi usare {1}
+
+[core 27]
+{1} had an error and is off until you load again
+{1} ha avuto un errore e resta disattivato fino al prossimo caricamento
+
+[core 28]
+type
+scrivi
+
+[core 29]
+delete
+cancella
+
+[core 30]
+space
+spazio
+
+[core 31]
+capital
+maiuscola
+
+[core 32]
+done
+fatto
+
+[core 33]
+cancel
+annulla
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Se ne occupa Next Gen Gameplay finché il suo supporto è attivo.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Non usato con «Supporto a Next Gen Gameplay» attivo.
+
+[core 36]
+Needs Clutch on.
+Richiede «Frizione» attiva.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+Richiede «Frizione» o «Supporto a Next Gen Gameplay» attivo.
+
+[core 38]
+Needs Stall in high gears on.
+Richiede «Spegnimento in marce alte» attivo.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+I pedali avviano sempre il motore con «Frizione» disattivata.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+I pedali avviano sempre il motore con «Supporto a Next Gen Gameplay» attivo.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Non usato con lo schema delle marce «Automatico».
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+I pedali avviano sempre il motore con lo schema delle marce «Automatico» e «Supporto a Next Gen Gameplay».
+
+[core 43]
+Needs Money shift damage on.
+Richiede «Danni da fuorigiri» attivo.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Non usato con «Tieni il freno per la retro» attivo.
+
+[exterior_gauges 1]
+Exterior Gauges
+Exterior Gauges
+
+[exterior_gauges 2]
+Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials gets those of the Kenworth 963.
+Mostra sullo schermo il tachimetro e il contagiri del camion nella visuale esterna. Anche un camion di un'altra mod mostra i suoi. Uno senza strumenti riceve quelli del Kenworth 963.
+
+[exterior_gauges 3]
+Exterior Gauges size
+Dimensioni di Exterior Gauges
+
+[exterior_gauges 4]
+How big the dials are.
+Imposta le dimensioni degli strumenti.
+
+[exterior_gauges 5]
+Gear indicator
+Indicatore di marcia
+
+[exterior_gauges 6]
+Shows the gear between the gauges.
+Mostra la marcia tra gli strumenti.
+
+[exterior_gauges 7]
+Next Gen gauges
+Strumenti Next Gen
+
+[exterior_gauges 8]
+With Next Gen Gameplay this adds fuel and brake air and water and oil temperature and turbo pressure and the gear. You can hide that mod's own gauges in its F2 menu.
+Con Next Gen Gameplay aggiunge carburante, aria dei freni, temperatura di acqua e olio, pressione del turbo e la marcia. Puoi nascondere gli strumenti di quella mod nel suo menu F2.
+
+[exterior_gauges 9]
+Only its own gauges
+Solo i propri strumenti
+
+[exterior_gauges 10]
+Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
+Mostra solo gli strumenti che il camion ha nella propria cabina. Un camion senza contagiri non ne mostra nessuno. Disattivato: quelli mancanti vengono da un altro camion.
+
+[exterior_gauges 11]
+Exterior Gauges X
+Exterior Gauges X
+
+[exterior_gauges 12]
+How far across the screen the dials are: 0 is the left edge and 100 is the right.
+Posizione orizzontale degli strumenti sullo schermo: 0 è il bordo sinistro e 100 il destro.
+
+[exterior_gauges 13]
+Exterior Gauges Y
+Exterior Gauges Y
+
+[exterior_gauges 14]
+How far down the screen the dials are: 0 is the top and 100 is the bottom.
+Posizione verticale degli strumenti sullo schermo: 0 è in alto e 100 in basso.
+
+[exterior_gauges 15]
+Exterior Gauges: making the pictures. This happens once and can take some minutes
+Exterior Gauges: creazione delle immagini. Succede una volta sola e può richiedere alcuni minuti
+
+[exterior_gauges 16]
+Exterior Gauges: some pictures are missing. sr_dials.log in Documents\My Games\SnowRunner says why
+Exterior Gauges: mancano alcune immagini. Il motivo è in sr_dials.log, in Documents/My Games/SnowRunner

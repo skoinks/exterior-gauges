@@ -1,0 +1,242 @@
+Simplified Chinese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+只能在主菜单的“模组”中更改。
+
+[core 2]
+Press a key
+请按一个键
+
+[core 3]
+or
+或
+
+[core 4]
+D-pad up
+方向键上
+
+[core 5]
+D-pad down
+方向键下
+
+[core 6]
+D-pad left
+方向键左
+
+[core 7]
+D-pad right
+方向键右
+
+[core 8]
+left stick
+左摇杆
+
+[core 9]
+right stick
+右摇杆
+
+[core 10]
+Cross
+叉键
+
+[core 11]
+Circle
+圆圈键
+
+[core 12]
+Square
+方块键
+
+[core 13]
+Triangle
+三角键
+
+[core 14]
+The same key is also {1}.
+此按键也用于“{1}”。
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+用左右选择键盘或控制器，然后按下进行更改。
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+键盘：按下新按键。Esc保留原按键，Delete恢复默认，Backspace清除按键。
+
+[core 17]
+To change the controller button
+更改控制器按键：
+
+[core 18]
+Press a button
+请按一个按键
+
+[core 19]
+Keyboard
+键盘
+
+[core 20]
+Controller
+控制器
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+未安装模组。请将.srmod文件放入scripts/srmods文件夹，然后重启游戏。
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+按下新按键。如需组合键，按住第一个再按第二个。不按则保留原按键。在此行按住左可恢复默认，按住右可清除按键。
+
+[core 23]
+The same controller button is also {1}.
+此控制器按键也用于“{1}”。
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+仅在卡车外有效，因此可以使用驾驶时另有用途的按键。
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+单独使用一个按键时，驾驶中该按键原有的游戏功能会失效。
+
+[core 26]
+Can't use {1}
+无法使用{1}
+
+[core 27]
+{1} had an error and is off until you load again
+“{1}”出错，重新读取存档前将保持关闭
+
+[core 28]
+type
+输入
+
+[core 29]
+delete
+删除
+
+[core 30]
+space
+空格
+
+[core 31]
+capital
+大写
+
+[core 32]
+done
+完成
+
+[core 33]
+cancel
+取消
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+支持开启时，由Next Gen Gameplay负责此功能。
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+“Next Gen Gameplay支持”开启时不使用。
+
+[core 36]
+Needs Clutch on.
+需要开启“离合器”。
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+需要开启“离合器”或“Next Gen Gameplay支持”。
+
+[core 38]
+Needs Stall in high gears on.
+需要开启“高挡位熄火”。
+
+[core 39]
+The pedals always start the engine with Clutch off.
+“离合器”关闭时，踩踏板总会启动引擎。
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+“Next Gen Gameplay支持”开启时，踩踏板总会启动引擎。
+
+[core 41]
+Not used with the Automatic shift pattern.
+换挡布局为“自动挡”时不使用。
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+换挡布局为“自动挡”且“Next Gen Gameplay支持”开启时，踩踏板总会启动引擎。
+
+[core 43]
+Needs Money shift damage on.
+需要开启“错挡超转损坏”。
+
+[core 44]
+Not used with Hold brake to reverse on.
+“按住刹车倒车”开启时不使用。
+
+[exterior_gauges 1]
+Exterior Gauges
+Exterior Gauges
+
+[exterior_gauges 2]
+Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials gets those of the Kenworth 963.
+在车外视角的屏幕上显示卡车自带的速度表和转速表。模组卡车也显示自己的仪表。没有仪表的卡车使用Kenworth 963的仪表。
+
+[exterior_gauges 3]
+Exterior Gauges size
+Exterior Gauges大小
+
+[exterior_gauges 4]
+How big the dials are.
+仪表的大小。
+
+[exterior_gauges 5]
+Gear indicator
+挡位显示
+
+[exterior_gauges 6]
+Shows the gear between the gauges.
+在仪表之间显示挡位。
+
+[exterior_gauges 7]
+Next Gen gauges
+Next Gen仪表
+
+[exterior_gauges 8]
+With Next Gen Gameplay this adds fuel and brake air and water and oil temperature and turbo pressure and the gear. You can hide that mod's own gauges in its F2 menu.
+使用Next Gen Gameplay时，增加燃油、刹车气压、水温、油温、涡轮压力和挡位。可在该模组的F2菜单中隐藏它自己的仪表。
+
+[exterior_gauges 9]
+Only its own gauges
+仅自带仪表
+
+[exterior_gauges 10]
+Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
+只显示卡车驾驶室里有的仪表，没有转速表的卡车就不显示转速表。关闭则用其他卡车的仪表补上缺少的部分。
+
+[exterior_gauges 11]
+Exterior Gauges X
+Exterior Gauges X
+
+[exterior_gauges 12]
+How far across the screen the dials are: 0 is the left edge and 100 is the right.
+仪表的水平位置：0为最左，100为最右。
+
+[exterior_gauges 13]
+Exterior Gauges Y
+Exterior Gauges Y
+
+[exterior_gauges 14]
+How far down the screen the dials are: 0 is the top and 100 is the bottom.
+仪表的垂直位置：0为最上，100为最下。
+
+[exterior_gauges 15]
+Exterior Gauges: making the pictures. This happens once and can take some minutes
+Exterior Gauges：正在生成图片。只需进行一次，可能需要几分钟
+
+[exterior_gauges 16]
+Exterior Gauges: some pictures are missing. sr_dials.log in Documents\My Games\SnowRunner says why
+Exterior Gauges：缺少部分图片。原因见Documents/My Games/SnowRunner中的sr_dials.log

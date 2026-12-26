@@ -1,0 +1,242 @@
+Czech. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Lze změnit pouze v hlavní nabídce v části MODY.
+
+[core 2]
+Press a key
+Stiskni klávesu
+
+[core 3]
+or
+nebo
+
+[core 4]
+D-pad up
+D-pad nahoru
+
+[core 5]
+D-pad down
+D-pad dolů
+
+[core 6]
+D-pad left
+D-pad doleva
+
+[core 7]
+D-pad right
+D-pad doprava
+
+[core 8]
+left stick
+levá páčka
+
+[core 9]
+right stick
+pravá páčka
+
+[core 10]
+Cross
+Křížek
+
+[core 11]
+Circle
+Kolečko
+
+[core 12]
+Square
+Čtverec
+
+[core 13]
+Triangle
+Trojúhelník
+
+[core 14]
+The same key is also {1}.
+Stejná klávesa je také: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Doleva a doprava vybereš klávesnici nebo ovladač. Stisknutím pak změníš.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Klávesnice: stiskni novou klávesu. Esc ponechá starou. Delete vrátí původní. Backspace nenechá žádnou.
+
+[core 17]
+To change the controller button
+Chceš-li změnit tlačítko ovladače,
+
+[core 18]
+Press a button
+Stiskni tlačítko
+
+[core 19]
+Keyboard
+Klávesnice
+
+[core 20]
+Controller
+Ovladač
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Nejsou nainstalované žádné mody. Vlož soubory .srmod do složky scripts/srmods a restartuj hru.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+stiskni nové. Pro dvě najednou podrž první a stiskni druhé. Počkej, chceš-li ponechat staré. Na tomto řádku podrž doleva pro původní nebo doprava pro žádné.
+
+[core 23]
+The same controller button is also {1}.
+Stejné tlačítko ovladače je také: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Funguje jen mimo auto, takže to může být tlačítko, které při jízdě dělá něco jiného.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Samostatné tlačítko přestane při jízdě dělat to, k čemu ho používá hra.
+
+[core 26]
+Can't use {1}
+Nelze použít: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+{1}: došlo k chybě, vypnuto do dalšího načtení
+
+[core 28]
+type
+napsat
+
+[core 29]
+delete
+smazat
+
+[core 30]
+space
+mezera
+
+[core 31]
+capital
+velké písmeno
+
+[core 32]
+done
+hotovo
+
+[core 33]
+cancel
+zrušit
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Tohle dělá Next Gen Gameplay, když je jeho podpora zapnutá.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Nepoužívá se při zapnuté volbě „Podpora Next Gen Gameplay“.
+
+[core 36]
+Needs Clutch on.
+Vyžaduje volbu „Spojka“.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+Vyžaduje volbu „Spojka“ nebo „Podpora Next Gen Gameplay“.
+
+[core 38]
+Needs Stall in high gears on.
+Vyžaduje volbu „Zhasínání na vysoký stupeň“.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Při vypnuté volbě „Spojka“ pedály vždy nastartují motor.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Při zapnuté volbě „Podpora Next Gen Gameplay“ pedály vždy nastartují motor.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Nepoužívá se se schématem řazení „Automatické“.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Se schématem řazení „Automatické“ a volbou „Podpora Next Gen Gameplay“ pedály vždy nastartují motor.
+
+[core 43]
+Needs Money shift damage on.
+Vyžaduje volbu „Poškození špatným podřazením“.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Nepoužívá se při zapnuté volbě „Couvání brzdou“.
+
+[exterior_gauges 1]
+Exterior Gauges
+Exterior Gauges
+
+[exterior_gauges 2]
+Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials gets those of the Kenworth 963.
+Při pohledu zvenku ukáže na obrazovce vlastní rychloměr a otáčkoměr auta. Auto z jiného modu ukáže také svoje. Auto bez budíků dostane ty z Kenworthu 963.
+
+[exterior_gauges 3]
+Exterior Gauges size
+Velikost Exterior Gauges
+
+[exterior_gauges 4]
+How big the dials are.
+Jak velké jsou budíky.
+
+[exterior_gauges 5]
+Gear indicator
+Ukazatel stupně
+
+[exterior_gauges 6]
+Shows the gear between the gauges.
+Ukazuje zařazený stupeň mezi budíky.
+
+[exterior_gauges 7]
+Next Gen gauges
+Budíky Next Gen
+
+[exterior_gauges 8]
+With Next Gen Gameplay this adds fuel and brake air and water and oil temperature and turbo pressure and the gear. You can hide that mod's own gauges in its F2 menu.
+S Next Gen Gameplay přidá palivo, tlak vzduchu v brzdách, teplotu vody a oleje, tlak turba a zařazený stupeň. Budíky samotného modu můžeš skrýt v jeho nabídce F2.
+
+[exterior_gauges 9]
+Only its own gauges
+Jen vlastní budíky
+
+[exterior_gauges 10]
+Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
+Ukáže jen ty budíky, které má auto ve své kabině. Auto bez otáčkoměru pak žádný neukáže. Když je volba vypnutá, chybějící budíky se vezmou z jiného auta.
+
+[exterior_gauges 11]
+Exterior Gauges X
+Exterior Gauges X
+
+[exterior_gauges 12]
+How far across the screen the dials are: 0 is the left edge and 100 is the right.
+Vodorovná poloha budíků: 0 je levý okraj obrazovky a 100 pravý.
+
+[exterior_gauges 13]
+Exterior Gauges Y
+Exterior Gauges Y
+
+[exterior_gauges 14]
+How far down the screen the dials are: 0 is the top and 100 is the bottom.
+Svislá poloha budíků: 0 je horní okraj obrazovky a 100 dolní.
+
+[exterior_gauges 15]
+Exterior Gauges: making the pictures. This happens once and can take some minutes
+Exterior Gauges: vytvářejí se obrázky. Stane se to jen jednou a může to trvat několik minut
+
+[exterior_gauges 16]
+Exterior Gauges: some pictures are missing. sr_dials.log in Documents\My Games\SnowRunner says why
+Exterior Gauges: některé obrázky chybí. Důvod najdeš v souboru sr_dials.log v Documents/My Games/SnowRunner

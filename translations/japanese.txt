@@ -1,0 +1,242 @@
+Japanese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+メインメニューの「MOD」でのみ変更できます。
+
+[core 2]
+Press a key
+キーを押す
+
+[core 3]
+or
+または
+
+[core 4]
+D-pad up
+十字キー上
+
+[core 5]
+D-pad down
+十字キー下
+
+[core 6]
+D-pad left
+十字キー左
+
+[core 7]
+D-pad right
+十字キー右
+
+[core 8]
+left stick
+左スティック
+
+[core 9]
+right stick
+右スティック
+
+[core 10]
+Cross
+×ボタン
+
+[core 11]
+Circle
+○ボタン
+
+[core 12]
+Square
+□ボタン
+
+[core 13]
+Triangle
+△ボタン
+
+[core 14]
+The same key is also {1}.
+同じキーが「{1}」にも使われています。
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+左右でキーボードかコントローラーを選び、押して変更します。
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+キーボード: 新しいキーを押します。Escで変更をやめ、Deleteで初期設定に戻し、Backspaceで割り当てなしにします。
+
+[core 17]
+To change the controller button
+コントローラーのボタンの変更:
+
+[core 18]
+Press a button
+ボタンを押す
+
+[core 19]
+Keyboard
+キーボード
+
+[core 20]
+Controller
+コントローラー
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Modがありません。.srmodファイルをscripts/srmodsフォルダーに入れて、ゲームを再起動してください。
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+新しいボタンを押します。2つ同時の場合は、1つ目を押したまま2つ目を押します。何も押さずに待つと元のままです。この行で左を長押しすると初期設定に戻り、右を長押しすると割り当てなしになります。
+
+[core 23]
+The same controller button is also {1}.
+同じコントローラーのボタンが「{1}」にも使われています。
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+トラックの外でのみ働くので、運転中に別の操作をするボタンも使えます。
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+単独のボタンを割り当てると、運転中はそのボタンの本来の操作ができなくなります。
+
+[core 26]
+Can't use {1}
+{1}は使えません
+
+[core 27]
+{1} had an error and is off until you load again
+「{1}」でエラーが発生したため、次のロードまでオフになります
+
+[core 28]
+type
+入力
+
+[core 29]
+delete
+削除
+
+[core 30]
+space
+スペース
+
+[core 31]
+capital
+大文字
+
+[core 32]
+done
+完了
+
+[core 33]
+cancel
+キャンセル
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+対応がオンの間は、Next Gen Gameplayがこれを行います。
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+「Next Gen Gameplay対応」がオンの間は使われません。
+
+[core 36]
+Needs Clutch on.
+「クラッチ」をオンにする必要があります。
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+「クラッチ」か「Next Gen Gameplay対応」をオンにする必要があります。
+
+[core 38]
+Needs Stall in high gears on.
+「高いギアでのエンスト」をオンにする必要があります。
+
+[core 39]
+The pedals always start the engine with Clutch off.
+「クラッチ」がオフの間は、常にペダルでエンジンがかかります。
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+「Next Gen Gameplay対応」がオンの間は、常にペダルでエンジンがかかります。
+
+[core 41]
+Not used with the Automatic shift pattern.
+シフトパターンが「オートマチック」のときは使われません。
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+シフトパターンが「オートマチック」で「Next Gen Gameplay対応」がオンの間は、常にペダルでエンジンがかかります。
+
+[core 43]
+Needs Money shift damage on.
+「オーバーレブのダメージ」をオンにする必要があります。
+
+[core 44]
+Not used with Hold brake to reverse on.
+「ブレーキ長押しでバック」がオンの間は使われません。
+
+[exterior_gauges 1]
+Exterior Gauges
+Exterior Gauges
+
+[exterior_gauges 2]
+Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials gets those of the Kenworth 963.
+車外視点の画面に、トラック自身の速度計と回転計を表示します。Modのトラックも自身のメーターを表示します。メーターがないトラックにはKenworth 963のものを使います。
+
+[exterior_gauges 3]
+Exterior Gauges size
+Exterior Gaugesのサイズ
+
+[exterior_gauges 4]
+How big the dials are.
+メーターの大きさです。
+
+[exterior_gauges 5]
+Gear indicator
+ギア表示
+
+[exterior_gauges 6]
+Shows the gear between the gauges.
+メーターの間にギアを表示します。
+
+[exterior_gauges 7]
+Next Gen gauges
+Next Genのメーター
+
+[exterior_gauges 8]
+With Next Gen Gameplay this adds fuel and brake air and water and oil temperature and turbo pressure and the gear. You can hide that mod's own gauges in its F2 menu.
+Next Gen Gameplayの使用時に、燃料、ブレーキのエア圧、水温、油温、ターボ圧、ギアを追加します。そのModのメーターはF2メニューで非表示にできます。
+
+[exterior_gauges 9]
+Only its own gauges
+自身のメーターのみ
+
+[exterior_gauges 10]
+Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
+トラックの運転席にあるメーターだけを表示します。回転計がないトラックでは表示されません。オフの場合、足りないものは別のトラックのメーターで補います。
+
+[exterior_gauges 11]
+Exterior Gauges X
+Exterior Gauges X
+
+[exterior_gauges 12]
+How far across the screen the dials are: 0 is the left edge and 100 is the right.
+メーターの横方向の位置です。0が左端、100が右端です。
+
+[exterior_gauges 13]
+Exterior Gauges Y
+Exterior Gauges Y
+
+[exterior_gauges 14]
+How far down the screen the dials are: 0 is the top and 100 is the bottom.
+メーターの縦方向の位置です。0が上端、100が下端です。
+
+[exterior_gauges 15]
+Exterior Gauges: making the pictures. This happens once and can take some minutes
+Exterior Gauges: 画像を作成中です。最初の1回だけで、数分かかることがあります
+
+[exterior_gauges 16]
+Exterior Gauges: some pictures are missing. sr_dials.log in Documents\My Games\SnowRunner says why
+Exterior Gauges: 一部の画像がありません。理由はDocuments/My Games/SnowRunnerのsr_dials.logにあります

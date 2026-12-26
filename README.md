@@ -88,6 +88,13 @@ To uninstall, delete `scripts\srmods\exterior_gauges.srmod`, `scripts\sr_dials.a
 - Volts, amps and oil pressure have no gauges of their own, because the game has no real values for them.
 - Co-op is untested.
 
+## Languages
+
+The mod follows the game's language: English, Brazilian Portuguese, Chinese (Simplified and Traditional), Czech, French, German, Italian, Japanese, Korean, Polish and Spanish.
+
+The translations are made by AI, and corrections are welcome. The texts are in [translations](translations): open an issue here or leave a
+comment on mod.io with the better wording.
+
 ## Problems
 
 - **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in
