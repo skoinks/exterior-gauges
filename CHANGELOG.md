@@ -5,6 +5,7 @@
 - Fixed: needles without a dial behind them when another mod changes the game's own trucks. A truck whose gauges are unchanged keeps them. The
   others get the Kenworth 963's.
 - Fixed: with such a mod the pictures were made again at every start.
+- Azov 5319: the rev counter in its cluster works, and the extra one is gone.
 
 ## 1.0.1
 
