@@ -89,7 +89,8 @@ To uninstall, delete `scripts\srmods\exterior_gauges.srmod`, `scripts\sr_dials.a
   gauges can't be read borrows another truck's.
 - The speedometer of a truck from another mod is as right or wrong as the one in its cab.
 - Volts, amps and oil pressure have no gauges of their own, because the game has no real values for them.
-- The game doesn't keep each truck's distance, so the total starts at the number painted on the dash and counts from when you install the mod.
+- The game doesn't keep each truck's distance, so the total starts at 0 and counts from when you install the mod. The trip counter starts at 0 each
+  time you start the game.
 - If there are several Don 71 on the map, the cabs of all of them show yours.
 - Co-op is untested.
 
