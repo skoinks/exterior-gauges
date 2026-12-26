@@ -177,6 +177,10 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 '브레이크를 길게 눌러 후진'이 켜져 있으면 사용되지 않습니다.
 
+[core 45]
+Exterior Gauges does this. Its own Speedometer fix is on.
+Exterior Gauges가 이 기능을 합니다. 그쪽의 “속도계 수정” 옵션이 켜져 있습니다.
+
 [exterior_gauges 1]
 Exterior Gauges
 Exterior Gauges
@@ -221,9 +225,25 @@ Shows only the gauges the truck has in its own cab. A truck without a rev counte
 Dash lamps and counters
 계기판 램프와 거리계
 
-[exterior_gauges 19]
-Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
-계기판의 경고등과 거리계가 운전석과 외부 시점에서 작동합니다. 지금은 Don 71만 지원합니다.
+[exterior_gauges 20]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only some trucks have them.
+계기판의 경고등과 거리계가 운전석과 외부 시점에서 작동합니다. 지금은 일부 트럭만 지원합니다.
+
+[exterior_gauges 21]
+Distance counter
+거리계
+
+[exterior_gauges 22]
+Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
+거리계가 없는 트럭에는 기어 표시 아래에 거리계를 보여 줍니다. 일부 중장비에는 시간계가 나옵니다.
+
+[exterior_gauges 23]
+Speedometer fix
+속도계 수정
+
+[exterior_gauges 24]
+Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
+게임의 트럭 75대에서 운전석 속도계가 올바른 속도를 표시합니다. 변경하려면 재시작해야 합니다.
 
 [exterior_gauges 11]
 Exterior Gauges X

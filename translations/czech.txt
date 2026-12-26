@@ -177,6 +177,10 @@ Vyžaduje volbu „Poškození špatným podřazením“.
 Not used with Hold brake to reverse on.
 Nepoužívá se při zapnuté volbě „Couvání brzdou“.
 
+[core 45]
+Exterior Gauges does this. Its own Speedometer fix is on.
+Dělá to Exterior Gauges. Jeho volba „Oprava rychloměrů“ je zapnutá.
+
 [exterior_gauges 1]
 Exterior Gauges
 Exterior Gauges
@@ -221,9 +225,25 @@ Ukáže jen ty budíky, které má auto ve své kabině. Auto bez otáčkoměru 
 Dash lamps and counters
 Kontrolky a počítadla na palubní desce
 
-[exterior_gauges 19]
-Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
-Rozchodí kontrolky a počítadla kilometrů na palubní desce, v kabině i při pohledu zvenku. Zatím je má jen Don 71.
+[exterior_gauges 20]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only some trucks have them.
+Rozchodí kontrolky a počítadla kilometrů na palubní desce, v kabině i při pohledu zvenku. Zatím je mají jen některé vozy.
+
+[exterior_gauges 21]
+Distance counter
+Počítadlo kilometrů
+
+[exterior_gauges 22]
+Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
+Pod převodem ukáže počítadlo kilometrů u vozů, které vlastní nemají. Některé těžké stroje mají počítadlo hodin.
+
+[exterior_gauges 23]
+Speedometer fix
+Oprava rychloměrů
+
+[exterior_gauges 24]
+Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
+Rychloměry v kabině ukazují správnou rychlost u 75 aut ze hry. Změna vyžaduje restart.
 
 [exterior_gauges 11]
 Exterior Gauges X

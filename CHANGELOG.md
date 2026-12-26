@@ -2,8 +2,13 @@
 
 ## 1.2
 
-- New: working lamps and distance counters on the Don 71's dash, in the cab and outside: handbrake, side lights, battery, choke, total and trip.
+- New: working warning lamps, distance counters and hour counters on the dash, in the cab and outside. So far on 11 trucks: DON 71, DAN 96320, GMC MH9500, DERRY "SAVIOR", Pacific P16, Azov 5319, Tatra FORCE T815-7, Jeep Wrangler, Kirovets K-7M, ZiKZ 612H and Chevrolet CK1500.
   You can switch them off with Dash lamps and counters.
+- New: Distance counter. A truck without a counter of its own gets one under the gear, in kilometers or miles. Some heavy machines get an hour
+  counter. It's in the outside view only.
+- New: with Next Gen gauges on, the lamps for hot water, hot oil and low brake air work on dashes that have them.
+- New: Speedometer fix, as in Overdue Maintenance. The needle in the cab shows the right speed on 75 of the game's trucks that had it wrong.
+  With both mods installed this one does it, and the option in Overdue Maintenance is grayed out.
 - Scouts from other mods whose dials can't be read get a scout's dials: up to 6000 revs, or 4000 with a tank of 120 liters or more. They got the
   Kenworth 963's, which end at 3000.
 

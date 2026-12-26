@@ -177,6 +177,10 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 Sans effet quand « Maintenir frein pour reculer » est activé.
 
+[core 45]
+Exterior Gauges does this. Its own Speedometer fix is on.
+Exterior Gauges s'en charge. Sa propre option « Correctif compteurs » est activée.
+
 [exterior_gauges 1]
 Exterior Gauges
 Exterior Gauges
@@ -221,9 +225,25 @@ Affiche seulement les cadrans que le camion a dans sa cabine. Un camion sans com
 Dash lamps and counters
 Voyants et compteurs du tableau de bord
 
-[exterior_gauges 19]
-Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
-Fait fonctionner les voyants et les compteurs de distance du tableau de bord, en cabine et en vue extérieure. Pour l'instant, seul le Don 71 en a.
+[exterior_gauges 20]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only some trucks have them.
+Fait fonctionner les voyants et les compteurs de distance du tableau de bord, en cabine et en vue extérieure. Pour l'instant, seuls certains camions en ont.
+
+[exterior_gauges 21]
+Distance counter
+Compteur de distance
+
+[exterior_gauges 22]
+Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
+Affiche un compteur de distance sous le rapport pour les camions qui n'en ont pas. Certains engins lourds reçoivent un compteur d'heures.
+
+[exterior_gauges 23]
+Speedometer fix
+Correctif compteurs
+
+[exterior_gauges 24]
+Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
+Les compteurs de vitesse en cabine indiquent la bonne vitesse sur 75 camions du jeu. Un redémarrage est nécessaire.
 
 [exterior_gauges 11]
 Exterior Gauges X

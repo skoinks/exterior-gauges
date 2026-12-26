@@ -177,6 +177,10 @@ Requiere «Daño por reducir de más» activado.
 Not used with Hold brake to reverse on.
 No se usa con «Mantener freno para reversa» activado.
 
+[core 45]
+Exterior Gauges does this. Its own Speedometer fix is on.
+Exterior Gauges ya lo hace. Su propia opción “Arreglo del velocímetro” está activada.
+
 [exterior_gauges 1]
 Exterior Gauges
 Exterior Gauges
@@ -221,9 +225,25 @@ Muestra solo los medidores que el camión tiene en su propia cabina. Un camión 
 Dash lamps and counters
 Luces y contadores del tablero
 
-[exterior_gauges 19]
-Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
-Hace que funcionen las luces de aviso y los contadores de distancia del tablero, en la cabina y en la vista exterior. Por ahora solo los tiene el Don 71.
+[exterior_gauges 20]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only some trucks have them.
+Hace que funcionen las luces de aviso y los contadores de distancia del tablero, en la cabina y en la vista exterior. Por ahora solo los tienen algunos camiones.
+
+[exterior_gauges 21]
+Distance counter
+Contador de distancia
+
+[exterior_gauges 22]
+Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
+Muestra un contador de distancia debajo de la marcha en los camiones que no tienen uno propio. Algunas máquinas pesadas llevan un contador de horas.
+
+[exterior_gauges 23]
+Speedometer fix
+Arreglo del velocímetro
+
+[exterior_gauges 24]
+Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
+Los velocímetros de la cabina muestran la velocidad correcta en 75 camiones del juego. El cambio requiere reiniciar el juego.
 
 [exterior_gauges 11]
 Exterior Gauges X

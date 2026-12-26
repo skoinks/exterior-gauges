@@ -177,6 +177,10 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 「ブレーキ長押しでバック」がオンの間は使われません。
 
+[core 45]
+Exterior Gauges does this. Its own Speedometer fix is on.
+これはExterior Gaugesが行います。そちらの「速度計の修正」がオンです。
+
 [exterior_gauges 1]
 Exterior Gauges
 Exterior Gauges
@@ -221,9 +225,25 @@ Shows only the gauges the truck has in its own cab. A truck without a rev counte
 Dash lamps and counters
 ダッシュボードのランプと距離計
 
-[exterior_gauges 19]
-Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
-ダッシュボードの警告灯と距離計が、車内視点でも車外視点でも動くようになります。今のところDon 71だけが対応しています。
+[exterior_gauges 20]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only some trucks have them.
+ダッシュボードの警告灯と距離計が、車内視点でも車外視点でも動くようになります。今のところ一部のトラックだけが対応しています。
+
+[exterior_gauges 21]
+Distance counter
+距離計
+
+[exterior_gauges 22]
+Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
+距離計のないトラックでは、ギア表示の下に距離計を表示します。一部の重機ではアワーメーターになります。
+
+[exterior_gauges 23]
+Speedometer fix
+速度計の修正
+
+[exterior_gauges 24]
+Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
+ゲーム内の75台のトラックで、運転席の速度計が正しい速度を示すようになります。変更には再起動が必要です。
 
 [exterior_gauges 11]
 Exterior Gauges X

@@ -177,6 +177,10 @@ Wymaga opcji „Uszkodzenia od złej redukcji”.
 Not used with Hold brake to reverse on.
 Nie działa przy włączonej opcji „Cofanie hamulcem”.
 
+[core 45]
+Exterior Gauges does this. Its own Speedometer fix is on.
+Robi to Exterior Gauges. Jego opcja „Poprawka prędkościomierzy” jest włączona.
+
 [exterior_gauges 1]
 Exterior Gauges
 Exterior Gauges
@@ -221,9 +225,25 @@ Pokazuje tylko te zegary, które pojazd ma w swojej kabinie. Pojazd bez obrotomi
 Dash lamps and counters
 Kontrolki i liczniki na desce
 
-[exterior_gauges 19]
-Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
-Uruchamia kontrolki i liczniki przebiegu na desce rozdzielczej, w kabinie i w widoku z zewnątrz. Na razie ma je tylko Don 71.
+[exterior_gauges 20]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only some trucks have them.
+Uruchamia kontrolki i liczniki przebiegu na desce rozdzielczej, w kabinie i w widoku z zewnątrz. Na razie mają je tylko niektóre ciężarówki.
+
+[exterior_gauges 21]
+Distance counter
+Licznik przebiegu
+
+[exterior_gauges 22]
+Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
+Pokazuje licznik przebiegu pod biegiem, gdy ciężarówka nie ma własnego. Niektóre ciężkie maszyny dostają licznik godzin.
+
+[exterior_gauges 23]
+Speedometer fix
+Poprawka prędkościomierzy
+
+[exterior_gauges 24]
+Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
+Prędkościomierze w kabinie pokazują właściwą prędkość w 75 pojazdach z gry. Zmiana wymaga ponownego uruchomienia.
 
 [exterior_gauges 11]
 Exterior Gauges X
