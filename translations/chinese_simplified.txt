@@ -217,6 +217,14 @@ Only its own gauges
 Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
 只显示卡车驾驶室里有的仪表，没有转速表的卡车就不显示转速表。关闭则用其他卡车的仪表补上缺少的部分。
 
+[exterior_gauges 18]
+Dash lamps and counters
+仪表台指示灯和里程表
+
+[exterior_gauges 19]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
+让仪表台上的警示灯和里程表真正工作，驾驶室内和车外视角都有效。目前只有Don 71支持。
+
 [exterior_gauges 11]
 Exterior Gauges X
 Exterior Gauges X

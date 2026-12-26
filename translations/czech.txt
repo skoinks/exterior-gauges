@@ -217,6 +217,14 @@ Jen vlastní budíky
 Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
 Ukáže jen ty budíky, které má auto ve své kabině. Auto bez otáčkoměru pak žádný neukáže. Když je volba vypnutá, chybějící budíky se vezmou z jiného auta.
 
+[exterior_gauges 18]
+Dash lamps and counters
+Kontrolky a počítadla na palubní desce
+
+[exterior_gauges 19]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
+Rozchodí kontrolky a počítadla kilometrů na palubní desce, v kabině i při pohledu zvenku. Zatím je má jen Don 71.
+
 [exterior_gauges 11]
 Exterior Gauges X
 Exterior Gauges X

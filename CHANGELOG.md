@@ -2,6 +2,8 @@
 
 ## 1.2
 
+- New: working lamps and distance counters on the Don 71's dash, in the cab and outside: handbrake, side lights, battery, choke, total and trip.
+  You can switch them off with Dash lamps and counters.
 - Scouts from other mods whose dials can't be read get a scout's dials: up to 6000 revs, or 4000 with a tank of 120 liters or more. They got the
   Kenworth 963's, which end at 3000.
 

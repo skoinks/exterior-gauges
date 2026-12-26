@@ -217,6 +217,14 @@ Nur eigene Anzeigen
 Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
 Zeigt nur die Anzeigen, die der Truck in seinem Fahrerhaus hat. Ein Truck ohne Drehzahlmesser zeigt dann keinen. Ist das aus, kommen fehlende von einem anderen Truck.
 
+[exterior_gauges 18]
+Dash lamps and counters
+Lampen und Zähler im Armaturenbrett
+
+[exterior_gauges 19]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
+Lässt die Warnlampen und Kilometerzähler im Armaturenbrett funktionieren, in der Kabine und in der Außenansicht. Bisher hat sie nur der Don 71.
+
 [exterior_gauges 11]
 Exterior Gauges X
 Exterior Gauges X

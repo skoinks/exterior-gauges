@@ -217,6 +217,14 @@ Ses cadrans seulement
 Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
 Affiche seulement les cadrans que le camion a dans sa cabine. Un camion sans compte-tours n'en affiche alors pas. Désactivé : ceux qui manquent viennent d'un autre camion.
 
+[exterior_gauges 18]
+Dash lamps and counters
+Voyants et compteurs du tableau de bord
+
+[exterior_gauges 19]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
+Fait fonctionner les voyants et les compteurs de distance du tableau de bord, en cabine et en vue extérieure. Pour l'instant, seul le Don 71 en a.
+
 [exterior_gauges 11]
 Exterior Gauges X
 Exterior Gauges X

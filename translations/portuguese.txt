@@ -217,6 +217,14 @@ Só os próprios mostradores
 Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
 Mostra só os mostradores que o veículo tem na própria cabine. Um veículo sem conta-giros não mostra nenhum. Desativado: os que faltam vêm de outro veículo.
 
+[exterior_gauges 18]
+Dash lamps and counters
+Luzes e contadores do painel
+
+[exterior_gauges 19]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
+Faz funcionar as luzes de aviso e os contadores de distância do painel, na cabine e na visão externa. Por enquanto só o Don 71 tem isso.
+
 [exterior_gauges 11]
 Exterior Gauges X
 Exterior Gauges X

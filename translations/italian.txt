@@ -217,6 +217,14 @@ Solo i propri strumenti
 Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
 Mostra solo gli strumenti che il camion ha nella propria cabina. Un camion senza contagiri non ne mostra nessuno. Disattivato: quelli mancanti vengono da un altro camion.
 
+[exterior_gauges 18]
+Dash lamps and counters
+Spie e contatori del cruscotto
+
+[exterior_gauges 19]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
+Fa funzionare le spie e i contatori della distanza del cruscotto, in cabina e nella visuale esterna. Per ora li ha solo il Don 71.
+
 [exterior_gauges 11]
 Exterior Gauges X
 Exterior Gauges X

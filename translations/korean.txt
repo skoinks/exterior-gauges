@@ -217,6 +217,14 @@ Only its own gauges
 Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
 트럭의 운전석에 있는 계기만 표시합니다. 회전계가 없는 트럭에는 회전계가 나오지 않습니다. 끄면 없는 계기를 다른 트럭의 것으로 채웁니다.
 
+[exterior_gauges 18]
+Dash lamps and counters
+계기판 램프와 거리계
+
+[exterior_gauges 19]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
+계기판의 경고등과 거리계가 운전석과 외부 시점에서 작동합니다. 지금은 Don 71만 지원합니다.
+
 [exterior_gauges 11]
 Exterior Gauges X
 Exterior Gauges X

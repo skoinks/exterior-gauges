@@ -12,6 +12,7 @@ Shows your truck's own speedometer and rev counter on the screen while you drive
 - The gear is shown between the dials.
 - Trucks from other mods show their own dials if they can be read. If not, they borrow another truck's: a
   scout gets the Khan 317 Sentinel's, a scout with a tank of 120 liters or more the TUZ 420's, and any other truck the Kenworth 963's.
+- Don 71: the handbrake, side light, battery and choke lamps and both distance counters work, in the cab too. Each truck keeps its own distance.
 - The dials are hidden in the cab, in menus and while you use a crane.
 
 ![Driving a Pacific P16 with its dials on the screen](images/driving.gif)
@@ -46,6 +47,7 @@ They are under **MODS**, in the main menu or the in-game Settings.
 | Gear indicator | On | Shows the gear between the gauges |
 | Next Gen gauges | Off | Adds the other gauges. On only with Next Gen Gameplay |
 | Only its own gauges | Off | Shows only the gauges the truck has in its own cab, and nothing from other trucks |
+| Dash lamps and counters | On | Makes the warning lamps and distance counters on the dash work, in the cab and outside. So far only on the Don 71 |
 | Exterior Gauges X | 50 | How far across the screen: 0 is the left edge, 100 the right |
 | Exterior Gauges Y | 92 | How far down the screen: 0 is the top, 100 the bottom |
 
@@ -79,7 +81,7 @@ To update, copy the new `scripts` folder over the old one.
 [Sideloader page](https://github.com/skoinks/sideloader/releases/latest).
 
 To uninstall, delete `scripts\srmods\exterior_gauges.srmod`, `scripts\sr_dials.asi` and the folder
-`Documents\My Games\SnowRunner\Media\Mods\sr_dash`. If you have no other Sideloader mods, delete `scripts\srloader.asi` too.
+`Documents\My Games\SnowRunner\Media\Mods\sr_dash`. The distances are in `Documents\My Games\SnowRunner\sr_odometer_*.txt`. If you have no other Sideloader mods, delete `scripts\srloader.asi` too.
 
 ## Known limits
 
@@ -87,6 +89,8 @@ To uninstall, delete `scripts\srmods\exterior_gauges.srmod`, `scripts\sr_dials.a
   gauges can't be read borrows another truck's.
 - The speedometer of a truck from another mod is as right or wrong as the one in its cab.
 - Volts, amps and oil pressure have no gauges of their own, because the game has no real values for them.
+- The game doesn't keep each truck's distance, so the total starts at the number painted on the dash and counts from when you install the mod.
+- If there are several Don 71 on the map, the cabs of all of them show yours.
 - Co-op is untested.
 
 ## Languages

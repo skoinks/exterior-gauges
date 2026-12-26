@@ -217,6 +217,14 @@ Tylko własne zegary
 Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
 Pokazuje tylko te zegary, które pojazd ma w swojej kabinie. Pojazd bez obrotomierza wtedy go nie pokazuje. Gdy opcja jest wyłączona, brakujące zegary pochodzą z innego pojazdu.
 
+[exterior_gauges 18]
+Dash lamps and counters
+Kontrolki i liczniki na desce
+
+[exterior_gauges 19]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
+Uruchamia kontrolki i liczniki przebiegu na desce rozdzielczej, w kabinie i w widoku z zewnątrz. Na razie ma je tylko Don 71.
+
 [exterior_gauges 11]
 Exterior Gauges X
 Exterior Gauges X

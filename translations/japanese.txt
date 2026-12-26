@@ -217,6 +217,14 @@ Only its own gauges
 Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
 トラックの運転席にあるメーターだけを表示します。回転計がないトラックでは表示されません。オフの場合、足りないものは別のトラックのメーターで補います。
 
+[exterior_gauges 18]
+Dash lamps and counters
+ダッシュボードのランプと距離計
+
+[exterior_gauges 19]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
+ダッシュボードの警告灯と距離計が、車内視点でも車外視点でも動くようになります。今のところDon 71だけが対応しています。
+
 [exterior_gauges 11]
 Exterior Gauges X
 Exterior Gauges X

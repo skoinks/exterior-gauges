@@ -217,6 +217,14 @@ Solo sus propios medidores
 Shows only the gauges the truck has in its own cab. A truck without a rev counter then shows none. When this is off the missing ones come from another truck.
 Muestra solo los medidores que el camión tiene en su propia cabina. Un camión sin cuentarrevoluciones no muestra ninguno. Desactivado: los que faltan se toman de otro camión.
 
+[exterior_gauges 18]
+Dash lamps and counters
+Luces y contadores del tablero
+
+[exterior_gauges 19]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only the Don 71 has them.
+Hace que funcionen las luces de aviso y los contadores de distancia del tablero, en la cabina y en la vista exterior. Por ahora solo los tiene el Don 71.
+
 [exterior_gauges 11]
 Exterior Gauges X
 Exterior Gauges X
