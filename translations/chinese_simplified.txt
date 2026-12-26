@@ -225,9 +225,9 @@ Shows only the gauges the truck has in its own cab. A truck without a rev counte
 Dash lamps and counters
 仪表台指示灯和里程表
 
-[exterior_gauges 20]
-Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only some trucks have them.
-让仪表台上的警示灯和里程表真正工作，驾驶室内和车外视角都有效。目前只有部分卡车支持。
+[exterior_gauges 25]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view.
+让仪表台上的警示灯和里程表真正工作，驾驶室内和车外视角都有效。
 
 [exterior_gauges 21]
 Distance counter

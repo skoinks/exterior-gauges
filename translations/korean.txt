@@ -225,9 +225,9 @@ Shows only the gauges the truck has in its own cab. A truck without a rev counte
 Dash lamps and counters
 계기판 램프와 거리계
 
-[exterior_gauges 20]
-Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only some trucks have them.
-계기판의 경고등과 거리계가 운전석과 외부 시점에서 작동합니다. 지금은 일부 트럭만 지원합니다.
+[exterior_gauges 25]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view.
+계기판의 경고등과 거리계가 운전석과 외부 시점에서 작동합니다.
 
 [exterior_gauges 21]
 Distance counter

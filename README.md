@@ -12,7 +12,7 @@ Shows your truck's own speedometer and rev counter on the screen while you drive
 - The gear is shown between the dials.
 - Trucks from other mods show their own dials if they can be read. If not, they borrow another truck's: a
   scout gets the Khan 317 Sentinel's, a scout with a tank of 120 liters or more the TUZ 420's, and any other truck the Kenworth 963's.
-- On 11 trucks the warning lamps and the distance or hour counters on the dash work, in the cab too: DON 71, DAN 96320, GMC MH9500, DERRY "SAVIOR", Pacific P16, Azov 5319, Tatra FORCE T815-7, Jeep Wrangler, Kirovets K-7M, ZiKZ 612H and Chevrolet CK1500.
+- The warning lamps and the distance and hour counters on the dash work, in the cab too. 108 of the 120 trucks have some.
 - A truck without a distance counter gets one under the gear. Some heavy machines get an hour counter. Each truck keeps its own distance and hours.
 - The speedometer needle in the cab shows the right speed too, on 75 of the game's trucks that have it wrong.
 - The dials are hidden in the cab, in menus and while you use a crane.
@@ -49,7 +49,7 @@ They are under **MODS**, in the main menu or the in-game Settings.
 | Gear indicator | On | Shows the gear between the gauges |
 | Next Gen gauges | Off | Adds the other gauges. On only with Next Gen Gameplay |
 | Only its own gauges | Off | Shows only the gauges the truck has in its own cab, and nothing from other trucks |
-| Dash lamps and counters | On | Makes the warning lamps and counters on the dash work, in the cab and outside. So far on 11 trucks |
+| Dash lamps and counters | On | Makes the warning lamps and counters on the dash work, in the cab and outside. |
 | Distance counter | On | Shows a distance or hour counter under the gear for a truck without its own |
 | Speedometer fix | On | The needle in the cab shows the right speed. Takes a restart to change. If you also have Overdue Maintenance, its own Speedometer fix is grayed out while this is on |
 | Exterior Gauges X | 50 | How far across the screen: 0 is the left edge, 100 the right |
@@ -96,7 +96,7 @@ To uninstall, delete `scripts\srmods\exterior_gauges.srmod`, `scripts\sr_dials.a
 - The game doesn't keep each truck's distance, so the total starts at 0 and counts from when you install the mod. The trip counter starts at 0 each
   time you start the game.
 - If there are several trucks of the same model on the map, the cabs of all of them show your truck's lamps and counters.
-- Lamps for things the game doesn't have, such as turn signals and ABS, stay dark on these 11 trucks.
+- Lamps for things the game doesn't have, such as turn signals and ABS, stay dark. Lamps without a sign stay as the game has them.
 - Co-op is untested.
 
 ## Languages

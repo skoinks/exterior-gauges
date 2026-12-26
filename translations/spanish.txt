@@ -225,9 +225,9 @@ Muestra solo los medidores que el camión tiene en su propia cabina. Un camión 
 Dash lamps and counters
 Luces y contadores del tablero
 
-[exterior_gauges 20]
-Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only some trucks have them.
-Hace que funcionen las luces de aviso y los contadores de distancia del tablero, en la cabina y en la vista exterior. Por ahora solo los tienen algunos camiones.
+[exterior_gauges 25]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view.
+Hace que funcionen las luces de aviso y los contadores de distancia del tablero, en la cabina y en la vista exterior.
 
 [exterior_gauges 21]
 Distance counter

@@ -225,9 +225,9 @@ Affiche seulement les cadrans que le camion a dans sa cabine. Un camion sans com
 Dash lamps and counters
 Voyants et compteurs du tableau de bord
 
-[exterior_gauges 20]
-Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only some trucks have them.
-Fait fonctionner les voyants et les compteurs de distance du tableau de bord, en cabine et en vue extérieure. Pour l'instant, seuls certains camions en ont.
+[exterior_gauges 25]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view.
+Fait fonctionner les voyants et les compteurs de distance du tableau de bord, en cabine et en vue extérieure.
 
 [exterior_gauges 21]
 Distance counter

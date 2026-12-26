@@ -225,9 +225,9 @@ Zeigt nur die Anzeigen, die der Truck in seinem Fahrerhaus hat. Ein Truck ohne D
 Dash lamps and counters
 Lampen und Zähler im Armaturenbrett
 
-[exterior_gauges 20]
-Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only some trucks have them.
-Lässt die Warnlampen und Kilometerzähler im Armaturenbrett funktionieren, in der Kabine und in der Außenansicht. Bisher haben sie nur einige Trucks.
+[exterior_gauges 25]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view.
+Lässt die Warnlampen und Kilometerzähler im Armaturenbrett funktionieren, in der Kabine und in der Außenansicht.
 
 [exterior_gauges 21]
 Distance counter

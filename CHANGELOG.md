@@ -2,8 +2,8 @@
 
 ## 1.2
 
-- New: working warning lamps, distance counters and hour counters on the dash, in the cab and outside. So far on 11 trucks: DON 71, DAN 96320, GMC MH9500, DERRY "SAVIOR", Pacific P16, Azov 5319, Tatra FORCE T815-7, Jeep Wrangler, Kirovets K-7M, ZiKZ 612H and Chevrolet CK1500.
-  You can switch them off with Dash lamps and counters.
+- New: working warning lamps, distance counters and hour counters on the dash, in the cab and outside. 108 of the 120 trucks have some.
+  The lamps are the ones the truck has: none are added. You can switch them off with Dash lamps and counters.
 - New: Distance counter. A truck without a counter of its own gets one under the gear, in kilometers or miles. Some heavy machines get an hour
   counter. It's in the outside view only.
 - New: with Next Gen gauges on, the lamps for hot water, hot oil and low brake air work on dashes that have them.

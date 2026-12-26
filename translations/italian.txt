@@ -225,9 +225,9 @@ Mostra solo gli strumenti che il camion ha nella propria cabina. Un camion senza
 Dash lamps and counters
 Spie e contatori del cruscotto
 
-[exterior_gauges 20]
-Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view. So far only some trucks have them.
-Fa funzionare le spie e i contatori della distanza del cruscotto, in cabina e nella visuale esterna. Per ora li hanno solo alcuni camion.
+[exterior_gauges 25]
+Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view.
+Fa funzionare le spie e i contatori della distanza del cruscotto, in cabina e nella visuale esterna.
 
 [exterior_gauges 21]
 Distance counter
