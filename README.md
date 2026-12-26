@@ -10,7 +10,8 @@ Shows your truck's own speedometer and rev counter on the screen while you drive
   from a similar truck.
 - Many speedometers in the game are wrong. These show the real speed.
 - The gear is shown between the dials.
-- Trucks from other mods show their own dials if they can be read. If not, they get the Kenworth 963's.
+- Trucks from other mods show their own dials if they can be read. If not, they borrow another truck's: a
+  scout gets the Khan 317 Sentinel's, a scout with a tank of 120 liters or more the TUZ 420's, and any other truck the Kenworth 963's.
 - The dials are hidden in the cab, in menus and while you use a crane.
 
 ![Driving a Pacific P16 with its dials on the screen](images/driving.gif)
@@ -83,7 +84,7 @@ To uninstall, delete `scripts\srmods\exterior_gauges.srmod`, `scripts\sr_dials.a
 ## Known limits
 
 - Modded trucks aren't guaranteed to work. That includes mods that change the game's own trucks, even if it's only a bumper. A truck whose
-  gauges can't be read gets the Kenworth 963's.
+  gauges can't be read borrows another truck's.
 - The speedometer of a truck from another mod is as right or wrong as the one in its cab.
 - Volts, amps and oil pressure have no gauges of their own, because the game has no real values for them.
 - Co-op is untested.

@@ -181,9 +181,9 @@ Ohne Wirkung, wenn „Bremse halten für Rückwärts“ an ist.
 Exterior Gauges
 Exterior Gauges
 
-[exterior_gauges 2]
-Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials gets those of the Kenworth 963.
-Zeigt in der Außenansicht den eigenen Tacho und Drehzahlmesser des Trucks auf dem Bildschirm. Auch Trucks aus anderen Mods zeigen ihre eigenen. Hat einer keine Anzeigen, bekommt er die des Kenworth 963.
+[exterior_gauges 17]
+Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials borrows another truck's.
+Zeigt in der Außenansicht den eigenen Tacho und Drehzahlmesser des Trucks auf dem Bildschirm. Auch Trucks aus anderen Mods zeigen ihre eigenen. Hat einer keine Anzeigen, bekommt er die eines anderen Trucks.
 
 [exterior_gauges 3]
 Exterior Gauges size

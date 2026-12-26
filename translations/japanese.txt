@@ -181,9 +181,9 @@ Not used with Hold brake to reverse on.
 Exterior Gauges
 Exterior Gauges
 
-[exterior_gauges 2]
-Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials gets those of the Kenworth 963.
-車外視点の画面に、トラック自身の速度計と回転計を表示します。Modのトラックも自身のメーターを表示します。メーターがないトラックにはKenworth 963のものを使います。
+[exterior_gauges 17]
+Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials borrows another truck's.
+車外視点の画面に、トラック自身の速度計と回転計を表示します。Modのトラックも自身のメーターを表示します。メーターがないトラックには別のトラックのものを使います。
 
 [exterior_gauges 3]
 Exterior Gauges size

@@ -181,9 +181,9 @@ Nie działa przy włączonej opcji „Cofanie hamulcem”.
 Exterior Gauges
 Exterior Gauges
 
-[exterior_gauges 2]
-Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials gets those of the Kenworth 963.
-Pokazuje na ekranie własny prędkościomierz i obrotomierz pojazdu w widoku z zewnątrz. Pojazd z innego moda też pokazuje swoje. Pojazd bez zegarów dostaje te z Kenworth 963.
+[exterior_gauges 17]
+Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials borrows another truck's.
+Pokazuje na ekranie własny prędkościomierz i obrotomierz pojazdu w widoku z zewnątrz. Pojazd z innego moda też pokazuje swoje. Pojazd bez zegarów dostaje zegary innego pojazdu.
 
 [exterior_gauges 3]
 Exterior Gauges size

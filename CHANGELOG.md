@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2
+
+- Scouts from other mods whose dials can't be read get a scout's dials: up to 6000 revs, or 4000 with a tank of 120 liters or more. They got the
+  Kenworth 963's, which end at 3000.
+
 ## 1.1
 
 - New: the mod follows the game's language, with 11 translations next to English. They're made by AI, and corrections are welcome.

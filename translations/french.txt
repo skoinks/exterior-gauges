@@ -181,9 +181,9 @@ Sans effet quand « Maintenir frein pour reculer » est activé.
 Exterior Gauges
 Exterior Gauges
 
-[exterior_gauges 2]
-Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials gets those of the Kenworth 963.
-Affiche à l'écran le compteur de vitesse et le compte-tours du camion en vue extérieure. Un camion d'un autre mod affiche aussi les siens. S'il n'a pas de cadrans, il reçoit ceux du Kenworth 963.
+[exterior_gauges 17]
+Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials borrows another truck's.
+Affiche à l'écran le compteur de vitesse et le compte-tours du camion en vue extérieure. Un camion d'un autre mod affiche aussi les siens. S'il n'a pas de cadrans, il emprunte ceux d'un autre camion.
 
 [exterior_gauges 3]
 Exterior Gauges size

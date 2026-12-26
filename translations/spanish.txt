@@ -181,9 +181,9 @@ No se usa con «Mantener freno para reversa» activado.
 Exterior Gauges
 Exterior Gauges
 
-[exterior_gauges 2]
-Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials gets those of the Kenworth 963.
-Muestra en pantalla el velocímetro y el cuentarrevoluciones del propio camión en la vista exterior. Un camión de otro mod también muestra los suyos. Uno sin medidores recibe los del Kenworth 963.
+[exterior_gauges 17]
+Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials borrows another truck's.
+Muestra en pantalla el velocímetro y el cuentarrevoluciones del propio camión en la vista exterior. Un camión de otro mod también muestra los suyos. Uno sin medidores usa los de otro camión.
 
 [exterior_gauges 3]
 Exterior Gauges size

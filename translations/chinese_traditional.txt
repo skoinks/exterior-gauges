@@ -181,9 +181,9 @@ Not used with Hold brake to reverse on.
 Exterior Gauges
 Exterior Gauges
 
-[exterior_gauges 2]
-Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials gets those of the Kenworth 963.
-在車外視角的螢幕上顯示卡車原有的時速表和轉速表。模組卡車也顯示自己的儀表。沒有儀表的卡車使用Kenworth 963的儀表。
+[exterior_gauges 17]
+Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials borrows another truck's.
+在車外視角的螢幕上顯示卡車原有的時速表和轉速表。模組卡車也顯示自己的儀表。沒有儀表的卡車會借用另一輛卡車的儀表。
 
 [exterior_gauges 3]
 Exterior Gauges size

@@ -181,9 +181,9 @@ Nepoužívá se při zapnuté volbě „Couvání brzdou“.
 Exterior Gauges
 Exterior Gauges
 
-[exterior_gauges 2]
-Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials gets those of the Kenworth 963.
-Při pohledu zvenku ukáže na obrazovce vlastní rychloměr a otáčkoměr auta. Auto z jiného modu ukáže také svoje. Auto bez budíků dostane ty z Kenworthu 963.
+[exterior_gauges 17]
+Shows the truck's own speedometer and rev counter on the screen in the outside view. A truck from another mod shows its own too. One without dials borrows another truck's.
+Při pohledu zvenku ukáže na obrazovce vlastní rychloměr a otáčkoměr auta. Auto z jiného modu ukáže také svoje. Auto bez budíků si půjčí budíky jiného auta.
 
 [exterior_gauges 3]
 Exterior Gauges size
