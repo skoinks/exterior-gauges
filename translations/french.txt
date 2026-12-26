@@ -177,9 +177,9 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 Sans effet quand « Maintenir frein pour reculer » est activé.
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-Exterior Gauges s'en charge. Sa propre option « Correctif compteurs » est activée.
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+Exterior Gauges s'en charge. Sa propre option « Correctif cadrans cabine » est activée.
 
 [exterior_gauges 1]
 Exterior Gauges
@@ -237,13 +237,13 @@ Compteur de distance
 Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
 Affiche un compteur de distance sous le rapport pour les camions qui n'en ont pas. Certains engins lourds reçoivent un compteur d'heures.
 
-[exterior_gauges 23]
-Speedometer fix
-Correctif compteurs
+[exterior_gauges 26]
+Cab gauge fix
+Correctif cadrans cabine
 
-[exterior_gauges 24]
-Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
-Les compteurs de vitesse en cabine indiquent la bonne vitesse sur 75 camions du jeu. Un redémarrage est nécessaire.
+[exterior_gauges 28]
+In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
+En cabine : les compteurs de vitesse indiquent la bonne vitesse sur 75 camions, les manomètres d'air et d'huile qui ne bougeaient jamais fonctionnent sur 6, et les horloges donnent l'heure du jeu sur 5. Un redémarrage est nécessaire.
 
 [exterior_gauges 11]
 Exterior Gauges X

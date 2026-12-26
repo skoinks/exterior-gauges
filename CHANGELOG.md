@@ -7,7 +7,11 @@
 - New: Distance counter. A truck without a counter of its own gets one under the gear, in kilometers or miles. Some heavy machines get an hour
   counter. It's in the outside view only.
 - New: with Next Gen gauges on, the lamps for hot water, hot oil and low brake air work on dashes that have them.
-- New: Speedometer fix, as in Overdue Maintenance. The needle in the cab shows the right speed on 75 of the game's trucks that had it wrong.
+- New: Cab gauge fix. The speedometer in the cab shows the right speed on 75 of the game's trucks that had it wrong, as in Overdue Maintenance.
+  Air, oil and air filter gauges that never moved work on six: both GMCs, the Chevrolet Kodiak C70, CAT CT680, Ford CLT9000 and White
+  Western Star 4964. They show a usual value while the engine runs. Clocks show the game's time of day on five: Land Rover Defender 90, Derry
+  Longhorn 4520, Freightliner M916A1, International Paystar 5070 and Royal BM17. A stray needle no longer covers the Pacific P16's hour meter.
+- With Next Gen gauges, these six trucks have their own air gauge outside instead of a borrowed one.
   With both mods installed this one does it, and the option in Overdue Maintenance is grayed out.
 - Scouts from other mods whose dials can't be read get a scout's dials: up to 6000 revs, or 4000 with a tank of 120 liters or more. They got the
   Kenworth 963's, which end at 3000.

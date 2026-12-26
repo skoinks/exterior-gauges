@@ -177,9 +177,9 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 Ohne Wirkung, wenn „Bremse halten für Rückwärts“ an ist.
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-Das macht Exterior Gauges. Dort ist „Tacho-Fix“ eingeschaltet.
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+Das macht Exterior Gauges. Dort ist „Instrumente-Fix“ eingeschaltet.
 
 [exterior_gauges 1]
 Exterior Gauges
@@ -237,13 +237,13 @@ Kilometerzähler
 Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
 Zeigt unter dem Gang einen Kilometerzähler für Trucks, die keinen eigenen haben. Einige schwere Maschinen bekommen einen Betriebsstundenzähler.
 
-[exterior_gauges 23]
-Speedometer fix
-Tacho-Fix
+[exterior_gauges 26]
+Cab gauge fix
+Instrumente-Fix
 
-[exterior_gauges 24]
-Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
-Die Tachos im Fahrerhaus zeigen bei 75 Trucks des Spiels das richtige Tempo. Änderungen brauchen einen Neustart.
+[exterior_gauges 28]
+In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
+Im Fahrerhaus: Die Tachos zeigen bei 75 Trucks das richtige Tempo, bei 6 funktionieren Luft- und Öldruckanzeigen, die sich nie bewegt haben, und bei 5 zeigen die Uhren die Spielzeit. Änderungen brauchen einen Neustart.
 
 [exterior_gauges 11]
 Exterior Gauges X

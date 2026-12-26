@@ -177,9 +177,9 @@ Wymaga opcji „Uszkodzenia od złej redukcji”.
 Not used with Hold brake to reverse on.
 Nie działa przy włączonej opcji „Cofanie hamulcem”.
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-Robi to Exterior Gauges. Jego opcja „Poprawka prędkościomierzy” jest włączona.
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+Robi to Exterior Gauges. Jego opcja „Poprawka zegarów w kabinie” jest włączona.
 
 [exterior_gauges 1]
 Exterior Gauges
@@ -237,13 +237,13 @@ Licznik przebiegu
 Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
 Pokazuje licznik przebiegu pod biegiem, gdy ciężarówka nie ma własnego. Niektóre ciężkie maszyny dostają licznik godzin.
 
-[exterior_gauges 23]
-Speedometer fix
-Poprawka prędkościomierzy
+[exterior_gauges 26]
+Cab gauge fix
+Poprawka zegarów w kabinie
 
-[exterior_gauges 24]
-Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
-Prędkościomierze w kabinie pokazują właściwą prędkość w 75 pojazdach z gry. Zmiana wymaga ponownego uruchomienia.
+[exterior_gauges 28]
+In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
+W kabinie: prędkościomierze pokazują właściwą prędkość w 75 pojazdach, w 6 działają wskaźniki ciśnienia powietrza i oleju, które nigdy się nie ruszały, a w 5 zegary pokazują czas gry. Zmiana wymaga ponownego uruchomienia.
 
 [exterior_gauges 11]
 Exterior Gauges X

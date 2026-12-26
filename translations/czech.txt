@@ -177,9 +177,9 @@ Vyžaduje volbu „Poškození špatným podřazením“.
 Not used with Hold brake to reverse on.
 Nepoužívá se při zapnuté volbě „Couvání brzdou“.
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-Dělá to Exterior Gauges. Jeho volba „Oprava rychloměrů“ je zapnutá.
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+Dělá to Exterior Gauges. Jeho volba „Oprava budíků v kabině“ je zapnutá.
 
 [exterior_gauges 1]
 Exterior Gauges
@@ -237,13 +237,13 @@ Počítadlo kilometrů
 Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
 Pod převodem ukáže počítadlo kilometrů u vozů, které vlastní nemají. Některé těžké stroje mají počítadlo hodin.
 
-[exterior_gauges 23]
-Speedometer fix
-Oprava rychloměrů
+[exterior_gauges 26]
+Cab gauge fix
+Oprava budíků v kabině
 
-[exterior_gauges 24]
-Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
-Rychloměry v kabině ukazují správnou rychlost u 75 aut ze hry. Změna vyžaduje restart.
+[exterior_gauges 28]
+In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
+V kabině: rychloměry ukazují správnou rychlost u 75 aut, u 6 fungují ukazatele tlaku vzduchu a oleje, které se nikdy nehýbaly, a u 5 ukazují hodiny herní čas. Změna vyžaduje restart.
 
 [exterior_gauges 11]
 Exterior Gauges X

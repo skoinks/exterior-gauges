@@ -177,9 +177,9 @@ Richiede «Danni da fuorigiri» attivo.
 Not used with Hold brake to reverse on.
 Non usato con «Tieni il freno per la retro» attivo.
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-Lo fa Exterior Gauges. La sua opzione “Correzione tachimetro” è attiva.
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+Lo fa Exterior Gauges. La sua opzione “Correzione strumenti cabina” è attiva.
 
 [exterior_gauges 1]
 Exterior Gauges
@@ -237,13 +237,13 @@ Contatore della distanza
 Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
 Mostra un contatore della distanza sotto la marcia per i camion che non ne hanno uno. Alcuni mezzi pesanti hanno invece un contaore.
 
-[exterior_gauges 23]
-Speedometer fix
-Correzione tachimetro
+[exterior_gauges 26]
+Cab gauge fix
+Correzione strumenti cabina
 
-[exterior_gauges 24]
-Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
-I tachimetri in cabina mostrano la velocità giusta su 75 camion del gioco. La modifica richiede un riavvio del gioco.
+[exterior_gauges 28]
+In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
+In cabina: i tachimetri mostrano la velocità giusta su 75 camion, su 6 funzionano gli indicatori di pressione dell'aria e dell'olio che non si muovevano mai e su 5 gli orologi segnano l'ora del gioco. La modifica richiede un riavvio del gioco.
 
 [exterior_gauges 11]
 Exterior Gauges X

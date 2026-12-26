@@ -14,7 +14,8 @@ Shows your truck's own speedometer and rev counter on the screen while you drive
   scout gets the Khan 317 Sentinel's, a scout with a tank of 120 liters or more the TUZ 420's, and any other truck the Kenworth 963's.
 - The warning lamps and the distance and hour counters on the dash work, in the cab too. 108 of the 120 trucks have some.
 - A truck without a distance counter gets one under the gear. Some heavy machines get an hour counter. Each truck keeps its own distance and hours.
-- The speedometer needle in the cab shows the right speed too, on 75 of the game's trucks that have it wrong.
+- The speedometer needle in the cab shows the right speed too, on 75 of the game's trucks that have it wrong. Air and oil gauges in the cab
+  that never moved work on six trucks, and the clocks of five show the game's time of day.
 - The dials are hidden in the cab, in menus and while you use a crane.
 
 ![Driving a Pacific P16 with its dials on the screen](images/driving.gif)
@@ -51,7 +52,7 @@ They are under **MODS**, in the main menu or the in-game Settings.
 | Only its own gauges | Off | Shows only the gauges the truck has in its own cab, and nothing from other trucks |
 | Dash lamps and counters | On | Makes the warning lamps and counters on the dash work, in the cab and outside. |
 | Distance counter | On | Shows a distance or hour counter under the gear for a truck without its own |
-| Speedometer fix | On | The needle in the cab shows the right speed. Takes a restart to change. If you also have Overdue Maintenance, its own Speedometer fix is grayed out while this is on |
+| Cab gauge fix | On | Speedometers in the cab show the right speed, air and oil gauges that never moved work, and clocks show the game's time. Takes a restart to change. If you also have Overdue Maintenance, its own Speedometer fix is grayed out while this is on |
 | Exterior Gauges X | 50 | How far across the screen: 0 is the left edge, 100 the right |
 | Exterior Gauges Y | 92 | How far down the screen: 0 is the top, 100 the bottom |
 

@@ -177,9 +177,9 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 '브레이크를 길게 눌러 후진'이 켜져 있으면 사용되지 않습니다.
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-Exterior Gauges가 이 기능을 합니다. 그쪽의 “속도계 수정” 옵션이 켜져 있습니다.
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+Exterior Gauges가 이 기능을 합니다. 그쪽의 “운전석 계기 수정” 옵션이 켜져 있습니다.
 
 [exterior_gauges 1]
 Exterior Gauges
@@ -237,13 +237,13 @@ Distance counter
 Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
 거리계가 없는 트럭에는 기어 표시 아래에 거리계를 보여 줍니다. 일부 중장비에는 시간계가 나옵니다.
 
-[exterior_gauges 23]
-Speedometer fix
-속도계 수정
+[exterior_gauges 26]
+Cab gauge fix
+운전석 계기 수정
 
-[exterior_gauges 24]
-Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
-게임의 트럭 75대에서 운전석 속도계가 올바른 속도를 표시합니다. 변경하려면 재시작해야 합니다.
+[exterior_gauges 28]
+In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
+운전석에서 트럭 75대의 속도계가 올바른 속도를 표시하고, 6대에서 움직이지 않던 공기압계와 유압계가 작동하며, 5대의 시계가 게임 시간을 표시합니다. 변경하려면 재시작해야 합니다.
 
 [exterior_gauges 11]
 Exterior Gauges X

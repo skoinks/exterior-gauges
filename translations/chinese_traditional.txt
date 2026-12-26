@@ -177,9 +177,9 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 「按住剎車倒車」開啟時不使用。
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-此功能由Exterior Gauges提供，其「時速表修正」選項已開啟。
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+此功能由Exterior Gauges提供，其「駕駛室儀表修正」選項已開啟。
 
 [exterior_gauges 1]
 Exterior Gauges
@@ -237,13 +237,13 @@ Distance counter
 Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
 為沒有里程表的卡車在檔位下方顯示里程表。部分重型機械顯示工時表。
 
-[exterior_gauges 23]
-Speedometer fix
-時速表修正
+[exterior_gauges 26]
+Cab gauge fix
+駕駛室儀表修正
 
-[exterior_gauges 24]
-Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
-讓遊戲中75輛卡車的駕駛室時速表顯示正確的速度。變更後需要重新啟動遊戲。
+[exterior_gauges 28]
+In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
+在駕駛室內：75輛卡車的時速表顯示正確的速度，6輛卡車上從不動的氣壓表和油壓表正常運作，5輛卡車的時鐘顯示遊戲內時間。變更後需要重新啟動遊戲。
 
 [exterior_gauges 11]
 Exterior Gauges X

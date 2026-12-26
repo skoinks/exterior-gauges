@@ -177,9 +177,9 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 「ブレーキ長押しでバック」がオンの間は使われません。
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-これはExterior Gaugesが行います。そちらの「速度計の修正」がオンです。
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+これはExterior Gaugesが行います。そちらの「運転席メーターの修正」がオンです。
 
 [exterior_gauges 1]
 Exterior Gauges
@@ -237,13 +237,13 @@ Distance counter
 Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
 距離計のないトラックでは、ギア表示の下に距離計を表示します。一部の重機ではアワーメーターになります。
 
-[exterior_gauges 23]
-Speedometer fix
-速度計の修正
+[exterior_gauges 26]
+Cab gauge fix
+運転席メーターの修正
 
-[exterior_gauges 24]
-Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
-ゲーム内の75台のトラックで、運転席の速度計が正しい速度を示すようになります。変更には再起動が必要です。
+[exterior_gauges 28]
+In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
+運転席で、75台のトラックの速度計が正しい速度を示し、6台で動かなかった空気圧計と油圧計が動き、5台の時計がゲーム内の時刻を示すようになります。変更には再起動が必要です。
 
 [exterior_gauges 11]
 Exterior Gauges X

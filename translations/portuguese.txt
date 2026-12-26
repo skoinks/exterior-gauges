@@ -177,9 +177,9 @@ Requer “Dano por redução errada” ativado.
 Not used with Hold brake to reverse on.
 Não é usado com “Segurar freio para dar ré” ativado.
 
-[core 45]
-Exterior Gauges does this. Its own Speedometer fix is on.
-O Exterior Gauges faz isso. A opção “Correção do velocímetro” dele está ligada.
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+O Exterior Gauges faz isso. A opção “Correção do painel” dele está ligada.
 
 [exterior_gauges 1]
 Exterior Gauges
@@ -237,13 +237,13 @@ Contador de distância
 Shows a distance counter under the gear for a truck without its own. Some heavy machines get an hour counter.
 Mostra um contador de distância abaixo da marcha para caminhões que não têm um. Algumas máquinas pesadas recebem um horímetro.
 
-[exterior_gauges 23]
-Speedometer fix
-Correção do velocímetro
+[exterior_gauges 26]
+Cab gauge fix
+Correção do painel
 
-[exterior_gauges 24]
-Speedometers in the cab show the right speed on 75 of the game's trucks. Takes a restart to change.
-Os velocímetros da cabine mostram a velocidade certa em 75 veículos do jogo. Só muda depois de reiniciar o jogo.
+[exterior_gauges 28]
+In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
+Na cabine: os velocímetros mostram a velocidade certa em 75 veículos, em 6 funcionam os manômetros de ar e de óleo que nunca se mexiam, e em 5 os relógios mostram a hora do jogo. Só muda depois de reiniciar o jogo.
 
 [exterior_gauges 11]
 Exterior Gauges X
