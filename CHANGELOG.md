@@ -2,7 +2,7 @@
 
 ## 1.3
 
-- The newest loader (Sideloader 1.23).
+- The newest loader (Sideloader 1.23). Weather Effects Overhaul needs it.
 
 ## 1.2
 
