@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4
+
+- Fixed: with some ASI loaders the mod didn't start, or only on some starts of the game.
+- The newest loader (Sideloader 1.24).
+
 ## 1.3
 
 - The newest loader (Sideloader 1.23). Weather Effects Overhaul needs it.
