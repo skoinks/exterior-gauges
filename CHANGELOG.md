@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.2
+
+- Small fixes in the translations.
+- The newest loader (Sideloader 1.28).
+
 ## 1.5.1
 
 - Fixed: the dash lamps and clocks stayed off when the game was started with Spotter Launcher's ASI loader.
