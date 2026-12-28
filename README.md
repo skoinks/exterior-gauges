@@ -41,7 +41,9 @@ Trucks with a whole instrument cluster show all of it.
 ## With other mods
 
 - **Next Gen Gameplay:** switch on **Next Gen gauges** in MODS. It adds gauges for fuel, brake air, water temperature, oil temperature and boost, also from
-  the truck's own cab where it has them. You can hide that mod's own gauges in its F2 menu. Scouts only get a brake air gauge if there is one
+  the truck's own cab where it has them. You can hide that mod's own gauges in its F2 menu.
+  The gauges on the screen go with the game's speed panel, so a HUD setting that hides the panel, such as immersive mode, hides them too.
+  That mod's own gauges stay on. Scouts only get a brake air gauge if there is one
   in their cab.
 - **[Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul):** the rev counter and the gear follow its gearbox. Use version 1.20 or newer.
 
