@@ -83,6 +83,8 @@ Sideloader, the mod loader, is included.
 some minutes. You can play meanwhile, and a line at the bottom of the screen says so if your truck's dials aren't ready. It happens again only
 after a game update or a new version of the mod. New truck mods are added at the next start.
 
+It also installs through Spotter Launcher: add [Sideloader](https://github.com/skoinks/sideloader) there too. The `.modinfo.json` and `.banner.png` files in the zip are for it.
+
 On Linux or a Steam Deck, Proton doesn't load `dinput8.dll` by itself. In Steam, set the game's launch options to:
 
 ```

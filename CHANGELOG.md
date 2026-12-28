@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.1
+
+- Fixed: the dash lamps and clocks stayed off when the game was started with Spotter Launcher's ASI loader.
+- Installs through Spotter Launcher too. Add Sideloader there as well.
+- The newest loader (Sideloader 1.27).
+
 ## 1.5
 
 - Fixed: on both ANK MK38 trucks the fuel gauge was cut off, with a piece of the dashboard in it.
