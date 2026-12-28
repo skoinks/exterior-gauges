@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5
+
+- Fixed: on both ANK MK38 trucks the fuel gauge was cut off, with a piece of the dashboard in it.
+- The newest loader (Sideloader 1.26).
+
 ## 1.4
 
 - Fixed: with some ASI loaders the mod didn't start, or only on some starts of the game.
