@@ -223,7 +223,7 @@ Affiche à l'écran le compteur de vitesse et le compte-tours du camion en vue e
 
 [exterior_gauges 30]
 Gauges Overhaul size
-Taille d'Gauges Overhaul
+Taille de Gauges Overhaul
 
 [exterior_gauges 4]
 How big the dials are.
