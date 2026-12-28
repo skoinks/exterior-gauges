@@ -3,6 +3,7 @@
 ## 1.5
 
 - Fixed: on both ANK MK38 trucks the fuel gauge was cut off, with a piece of the dashboard in it.
+- The black of the outside dials is darker now, so the figures stand out more. The first start after the update draws the dials again.
 - The newest loader (Sideloader 1.26).
 
 ## 1.4
