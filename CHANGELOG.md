@@ -3,6 +3,7 @@
 ## 1.5
 
 - Fixed: on both ANK MK38 trucks the fuel gauge was cut off, with a piece of the dashboard in it.
+- Fixed: the Chevrolet Apache's dial had pieces of the orange dashboard in its corners. Smaller cutting faults are gone on 14 other trucks, such as the PLAD 440, STEP 39331 Pike and Kirovets K-700.
 - The black of the outside dials is a bit darker now, so the figures stand out more. The first start after the update draws the dials again.
 - The newest loader (Sideloader 1.26).
 
