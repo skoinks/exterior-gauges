@@ -17,7 +17,12 @@ It was called Exterior Gauges before version 1.2.
 - A truck without a distance counter gets one under the gear. Some heavy machines get an hour counter. Each truck keeps its own distance and hours.
 - The speedometer needle in the cab shows the right speed too, on 75 of the game's trucks that have it wrong. Air and oil gauges in the cab
   that never moved work on six trucks, and the clocks of five show the game's time of day.
+- The dials light up with the headlights, in the cab and in the outside view.
 - The dials are hidden in the cab, in menus and while you use a crane.
+
+![The dials in the outside view light up with the headlights](images/lit_outside.gif)
+
+![The same in the cab](images/lit_cab.gif)
 
 The TUZ 108 Warthog starts: battery, handbrake, glow plug, headlights, then the diff lock.
 
@@ -62,8 +67,9 @@ They are under **MODS**, in the main menu or the in-game Settings.
 | Next Gen gauges | Off | Adds the other gauges. On only with Next Gen Gameplay |
 | Only its own gauges | Off | Shows only the gauges the truck has in its own cab, and nothing from other trucks |
 | Dash lamps and counters | On | Makes the warning lamps and counters on the dash work, in the cab and outside. |
+| Lit gauges in outside view | On | The gauges in the outside view light up with the headlights |
 | Distance counter | On | Shows a distance or hour counter under the gear for a truck without its own |
-| Cab gauge fix | On | Speedometers in the cab show the right speed, air and oil gauges that never moved work, and clocks show the game's time. Takes a restart to change. If you also have Overdue Maintenance, its own Speedometer fix is grayed out while this is on |
+| Cab gauge fix | On | In the cab, the dials light up with the headlights, speedometers show the right speed, air and oil gauges that never moved work, and clocks show the game's time. Takes a restart to change. If you also have Overdue Maintenance, its own Speedometer fix is grayed out while this is on |
 | Gauges Overhaul X | 50 | How far across the screen: 0 is the left edge, 100 the right |
 | Gauges Overhaul Y | 92 | How far down the screen: 0 is the top, 100 the bottom |
 

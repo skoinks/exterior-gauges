@@ -265,6 +265,14 @@ Kontrolky a počítadla na palubní desce
 Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view.
 Rozchodí kontrolky a počítadla kilometrů na palubní desce, v kabině i při pohledu zvenku.
 
+[exterior_gauges 38]
+Lit gauges in outside view
+Podsvícené budíky ve vnějším pohledu
+
+[exterior_gauges 36]
+The gauges in the outside view light up with the headlights.
+Budíky ve vnějším pohledu se rozsvítí se světlomety.
+
 [exterior_gauges 21]
 Distance counter
 Počítadlo kilometrů
@@ -277,9 +285,9 @@ Pod převodem ukáže počítadlo kilometrů u vozů, které vlastní nemají. N
 Cab gauge fix
 Oprava budíků v kabině
 
-[exterior_gauges 28]
-In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
-V kabině: rychloměry ukazují správnou rychlost u 75 aut, u 6 fungují ukazatele tlaku vzduchu a oleje, které se nikdy nehýbaly, a u 5 ukazují hodiny herní čas. Změna vyžaduje restart.
+[exterior_gauges 37]
+In the cab, the dials light up with the headlights, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
+V kabině: budíky se rozsvítí se světlomety, rychloměry ukazují správnou rychlost u 75 aut, u 6 fungují ukazatele tlaku vzduchu a oleje, které se nikdy nehýbaly, a u 5 ukazují hodiny herní čas. Změna vyžaduje restart.
 
 [exterior_gauges 31]
 Gauges Overhaul X

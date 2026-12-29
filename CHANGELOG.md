@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.6
+
+- **The dials light up with the headlights**, in the cab and in the outside view. It goes by your headlight switch, day or night.
+- New option Lit gauges in outside view, on by default. In the cab it belongs to Cab gauge fix.
+- The first start makes the lit pictures from your own game files. It takes under a minute, in the background.
+- Fixed: the CLT9000 showed a second set of needles beside its dials.
+- Fixed: round warning lamps on five trucks had square corners.
+- The newest loader (Sideloader 1.29).
+
 ## 1.5.2
 
 - Small fixes in the translations.

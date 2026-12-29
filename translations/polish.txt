@@ -265,6 +265,14 @@ Kontrolki i liczniki na desce
 Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view.
 Uruchamia kontrolki i liczniki przebiegu na desce rozdzielczej, w kabinie i w widoku z zewnątrz.
 
+[exterior_gauges 38]
+Lit gauges in outside view
+Podświetlane zegary w widoku z zewnątrz
+
+[exterior_gauges 36]
+The gauges in the outside view light up with the headlights.
+Wskaźniki w widoku z zewnątrz zapalają się razem z reflektorami.
+
 [exterior_gauges 21]
 Distance counter
 Licznik przebiegu
@@ -277,9 +285,9 @@ Pokazuje licznik przebiegu pod biegiem, gdy ciężarówka nie ma własnego. Niek
 Cab gauge fix
 Poprawka zegarów w kabinie
 
-[exterior_gauges 28]
-In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
-W kabinie: prędkościomierze pokazują właściwą prędkość w 75 pojazdach, w 6 działają wskaźniki ciśnienia powietrza i oleju, które nigdy się nie ruszały, a w 5 zegary pokazują czas gry. Zmiana wymaga ponownego uruchomienia.
+[exterior_gauges 37]
+In the cab, the dials light up with the headlights, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
+W kabinie: wskaźniki zapalają się razem z reflektorami, prędkościomierze pokazują właściwą prędkość w 75 pojazdach, w 6 działają wskaźniki ciśnienia powietrza i oleju, które nigdy się nie ruszały, a w 5 zegary pokazują czas gry. Zmiana wymaga ponownego uruchomienia.
 
 [exterior_gauges 31]
 Gauges Overhaul X

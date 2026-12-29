@@ -265,6 +265,14 @@ Dash lamps and counters
 Makes the warning lamps and the distance counters on the dash work, in the cab and in the outside view.
 계기판의 경고등과 거리계가 운전석과 외부 시점에서 작동합니다.
 
+[exterior_gauges 38]
+Lit gauges in outside view
+외부 시점 계기 조명
+
+[exterior_gauges 36]
+The gauges in the outside view light up with the headlights.
+외부 시점의 계기가 전조등과 함께 켜집니다.
+
 [exterior_gauges 21]
 Distance counter
 거리계
@@ -277,9 +285,9 @@ Shows a distance counter under the gear for a truck without its own. Some heavy 
 Cab gauge fix
 운전석 계기 수정
 
-[exterior_gauges 28]
-In the cab, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
-운전석에서 트럭 75대의 속도계가 올바른 속도를 표시하고, 6대에서 움직이지 않던 공기압계와 유압계가 작동하며, 5대의 시계가 게임 시간을 표시합니다. 변경하려면 재시작해야 합니다.
+[exterior_gauges 37]
+In the cab, the dials light up with the headlights, speedometers show the right speed on 75 trucks, air and oil gauges that never moved work on 6, and clocks show the game's time on 5. Takes a restart to change.
+운전석에서 계기가 전조등과 함께 켜지고, 트럭 75대의 속도계가 올바른 속도를 표시하고, 6대에서 움직이지 않던 공기압계와 유압계가 작동하며, 5대의 시계가 게임 시간을 표시합니다. 변경하려면 재시작해야 합니다.
 
 [exterior_gauges 31]
 Gauges Overhaul X
