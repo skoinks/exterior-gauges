@@ -138,7 +138,6 @@ Report problems in Issues and attach `srloader.log` and `sr_dials.log` from `Doc
 
 - [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
 - [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance): QoL and bugfix pack for SnowRunner
-- [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
 - [Weather Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul): working wipers, and weather that changes by itself
 - [Immersive Minimap and GPS](https://github.com/skoinks/immersive-minimap-and-gps): a minimap in the corner and a GPS on the dash
 - [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
