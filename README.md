@@ -10,7 +10,7 @@ It was called Exterior Gauges before version 1.2.
 - All 120 trucks in the game have the dials from their own cab, with moving needles. If a truck has no speedometer or rev counter, it gets one
   from a similar truck.
 - Many speedometers in the game are wrong. These show the real speed.
-- The gear is shown between the dials.
+- The gauges stand in the order of the truck's real dash. The gear is shown between the dials.
 - Trucks from other mods show their own dials if they can be read. If not, they borrow another truck's: a
   scout gets the Khan 317 Sentinel's, a scout with a tank of 120 liters or more the TUZ 420's, and any other truck the Kenworth 963's.
 - The warning lamps and the distance and hour counters on the dash work, in the cab too. 108 of the 120 trucks have some.
@@ -62,6 +62,7 @@ They are under **MODS**, in the main menu or the in-game Settings.
 
 | Setting | Default | What it does |
 |---|---|---|
+| Gauges in outside view | On | Shows the gauges on the screen in the outside view. Off, the lamps and dials in the cab still work |
 | Gauges Overhaul size | 100% | How big the dials are, up to 200% |
 | Gear indicator | On | Shows the gear between the gauges |
 | Next Gen gauges | Off | Adds the other gauges. On only with Next Gen Gameplay |

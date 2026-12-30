@@ -117,6 +117,38 @@ Can't use {1}
 Wheel button {1}
 方向盘按钮{1}
 
+[core 59]
+Gearbox
+变速箱
+
+[core 58]
+Weather
+天气
+
+[core 66]
+Graphics
+图形
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+仪表
+
+[core 68]
+Trucks
+卡车
+
+[core 69]
+Map and menus
+地图和菜单
+
+[core 70]
+Other
+其他
+
 [core 28]
 type
 输入
@@ -232,6 +264,14 @@ Gauges Overhaul大小
 [exterior_gauges 4]
 How big the dials are.
 仪表的大小。
+
+[exterior_gauges 39]
+Gauges in outside view
+车外视角仪表
+
+[exterior_gauges 40]
+Shows the gauges on the screen in the outside view. When this is off the lamps and dials in the cab still work.
+在车外视角的屏幕上显示仪表。关闭后，驾驶室内的指示灯和仪表仍然有效。
 
 [exterior_gauges 5]
 Gear indicator

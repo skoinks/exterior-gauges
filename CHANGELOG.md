@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.7
+
+- **The gauges stand as on the truck's real dash,** as its driver sees them. The speedometer and the rev counter trade places on 46 trucks. With Next Gen
+  Gameplay the small gauges are on their real side too, on most trucks. Thanks to Drezzy for the idea.
+- New option Gauges in outside view, on by default. Off: no gauges on the screen, and the lamps and dials in the cab still work.
+- Fixed: the black slot on the Chevrolet CK1500's speedometer had the wrong shape.
+- MODS has a tab for each kind of mod instead of one long list, with each mod's keys under its options.
+- The newest loader (Sideloader 1.30).
+
 ## 1.6
 
 - **The dials light up with the headlights**, in the cab and in the outside view. It goes by your headlight switch, day or night.

@@ -117,6 +117,38 @@ Can't use {1}
 Wheel button {1}
 휠 버튼 {1}
 
+[core 59]
+Gearbox
+변속기
+
+[core 58]
+Weather
+날씨
+
+[core 66]
+Graphics
+그래픽
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+계기판
+
+[core 68]
+Trucks
+트럭
+
+[core 69]
+Map and menus
+지도 및 메뉴
+
+[core 70]
+Other
+기타
+
 [core 28]
 type
 입력
@@ -232,6 +264,14 @@ Gauges Overhaul 크기
 [exterior_gauges 4]
 How big the dials are.
 계기의 크기입니다.
+
+[exterior_gauges 39]
+Gauges in outside view
+외부 시점 계기
+
+[exterior_gauges 40]
+Shows the gauges on the screen in the outside view. When this is off the lamps and dials in the cab still work.
+외부 시점에서 화면에 계기를 표시합니다. 꺼도 운전석의 경고등과 계기는 계속 작동합니다.
 
 [exterior_gauges 5]
 Gear indicator

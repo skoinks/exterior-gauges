@@ -117,6 +117,38 @@ Can't use {1}
 Wheel button {1}
 ハンドルボタン{1}
 
+[core 59]
+Gearbox
+ギアボックス
+
+[core 58]
+Weather
+天気
+
+[core 66]
+Graphics
+グラフィック
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+計器
+
+[core 68]
+Trucks
+トラック
+
+[core 69]
+Map and menus
+マップとメニュー
+
+[core 70]
+Other
+その他
+
 [core 28]
 type
 入力
@@ -232,6 +264,14 @@ Gauges Overhaulのサイズ
 [exterior_gauges 4]
 How big the dials are.
 メーターの大きさです。
+
+[exterior_gauges 39]
+Gauges in outside view
+車外視点のメーター
+
+[exterior_gauges 40]
+Shows the gauges on the screen in the outside view. When this is off the lamps and dials in the cab still work.
+車外視点で画面にメーターを表示します。オフにしても、運転席のランプとメーターは動作します。
 
 [exterior_gauges 5]
 Gear indicator

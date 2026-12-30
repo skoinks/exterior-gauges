@@ -117,6 +117,38 @@ No se puede usar {1}
 Wheel button {1}
 Botón {1} del volante
 
+[core 59]
+Gearbox
+Cambios
+
+[core 58]
+Weather
+Tiempo
+
+[core 66]
+Graphics
+Gráficos
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Indicadores
+
+[core 68]
+Trucks
+Camiones
+
+[core 69]
+Map and menus
+Mapa y menús
+
+[core 70]
+Other
+Otros
+
 [core 28]
 type
 escribir
@@ -232,6 +264,14 @@ Tamaño de Gauges Overhaul
 [exterior_gauges 4]
 How big the dials are.
 Define el tamaño de los medidores.
+
+[exterior_gauges 39]
+Gauges in outside view
+Indicadores en la vista exterior
+
+[exterior_gauges 40]
+Shows the gauges on the screen in the outside view. When this is off the lamps and dials in the cab still work.
+Muestra los indicadores en pantalla en la vista exterior. Si está desactivado, los testigos y los indicadores de la cabina siguen funcionando.
 
 [exterior_gauges 5]
 Gear indicator
