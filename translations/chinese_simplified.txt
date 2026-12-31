@@ -173,6 +173,34 @@ done
 cancel
 取消
 
+[core 74]
+Smoke
+烟雾
+
+[core 75]
+Picture
+画面
+
+[core 76]
+Truck effects
+卡车效果
+
+[core 77]
+Windshield
+挡风玻璃
+
+[core 78]
+Time
+时间
+
+[core 79]
+Ground
+地面
+
+[core 80]
+Testing
+测试
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 支持开启时，由Next Gen Gameplay负责此功能。
@@ -240,6 +268,18 @@ Needs Finer rain and snow on.
 [core 54]
 Only used with Weather on As the map has it.
 仅在“天气”设为“按地图原样”时使用。
+
+[core 71]
+Needs Free mouse in the cab on.
+需要开启“驾驶室内自由鼠标”。
+
+[core 72]
+Needs Free mouse outside on.
+需要开启“车外自由鼠标”。
+
+[core 73]
+Needs Center the cab view on.
+需要开启“驾驶室视角回正”。
 
 [core 56]
 Only used while your truck is shown as an arrow.

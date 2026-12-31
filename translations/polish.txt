@@ -173,6 +173,34 @@ gotowe
 cancel
 anuluj
 
+[core 74]
+Smoke
+Dym
+
+[core 75]
+Picture
+Obraz
+
+[core 76]
+Truck effects
+Efekty na pojazdach
+
+[core 77]
+Windshield
+Przednia szyba
+
+[core 78]
+Time
+Czas
+
+[core 79]
+Ground
+Podłoże
+
+[core 80]
+Testing
+Testy
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Robi to Next Gen Gameplay, gdy jego obsługa jest włączona.
@@ -240,6 +268,18 @@ Wymaga opcji „Drobniejszy deszcz i śnieg”.
 [core 54]
 Only used with Weather on As the map has it.
 Działa tylko, gdy „Pogoda” jest ustawiona na „Taka jak na mapie”.
+
+[core 71]
+Needs Free mouse in the cab on.
+Wymaga opcji „Swobodna mysz w kabinie”.
+
+[core 72]
+Needs Free mouse outside on.
+Wymaga opcji „Swobodna mysz na zewnątrz”.
+
+[core 73]
+Needs Center the cab view on.
+Wymaga opcji „Środkowanie widoku z kabiny”.
 
 [core 56]
 Only used while your truck is shown as an arrow.

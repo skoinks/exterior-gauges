@@ -173,6 +173,34 @@ terminé
 cancel
 annuler
 
+[core 74]
+Smoke
+Fumée
+
+[core 75]
+Picture
+Image
+
+[core 76]
+Truck effects
+Effets sur les camions
+
+[core 77]
+Windshield
+Pare-brise
+
+[core 78]
+Time
+Heure
+
+[core 79]
+Ground
+Sol
+
+[core 80]
+Testing
+Tests
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Next Gen Gameplay s'en charge tant que sa compatibilité est activée.
@@ -240,6 +268,18 @@ Needs Finer rain and snow on.
 [core 54]
 Only used with Weather on As the map has it.
 Ne sert que si « Météo » est sur « Celle de la carte ».
+
+[core 71]
+Needs Free mouse in the cab on.
+« Souris libre en cabine » doit être activé.
+
+[core 72]
+Needs Free mouse outside on.
+« Souris libre en vue extérieure » doit être activé.
+
+[core 73]
+Needs Center the cab view on.
+« Recentrer la vue en cabine » doit être activé.
 
 [core 56]
 Only used while your truck is shown as an arrow.

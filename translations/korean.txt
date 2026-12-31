@@ -173,6 +173,34 @@ done
 cancel
 취소
 
+[core 74]
+Smoke
+연기
+
+[core 75]
+Picture
+화면
+
+[core 76]
+Truck effects
+트럭 효과
+
+[core 77]
+Windshield
+앞유리
+
+[core 78]
+Time
+시간
+
+[core 79]
+Ground
+땅
+
+[core 80]
+Testing
+테스트
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 지원이 켜져 있는 동안에는 Next Gen Gameplay가 이 기능을 맡습니다.
@@ -240,6 +268,18 @@ Needs Finer rain and snow on.
 [core 54]
 Only used with Weather on As the map has it.
 '날씨'가 '맵 그대로'일 때만 사용됩니다.
+
+[core 71]
+Needs Free mouse in the cab on.
+'운전석 시점 자유 마우스'를 켜야 합니다.
+
+[core 72]
+Needs Free mouse outside on.
+'외부 시점 자유 마우스'를 켜야 합니다.
+
+[core 73]
+Needs Center the cab view on.
+'운전석 시점 정면 복귀'를 켜야 합니다.
 
 [core 56]
 Only used while your truck is shown as an arrow.

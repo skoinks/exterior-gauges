@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.8
+
+- The gauges on the screen hide by themselves when you enter the garage.
+- Each truck's dials have their own brightness at night, so bright ones no longer blur.
+- The dials light up with the marker lights too, if you have the new headlights of Weather and Effects Overhaul 1.1.
+- The newest loader (Sideloader 1.31).
+
 ## 1.7
 
 - **The gauges stand as on the truck's real dash,** as its driver sees them. The speedometer and the rev counter trade places on 46 trucks. With Next Gen

@@ -173,6 +173,34 @@ hotovo
 cancel
 zrušit
 
+[core 74]
+Smoke
+Kouř
+
+[core 75]
+Picture
+Obraz
+
+[core 76]
+Truck effects
+Efekty na autech
+
+[core 77]
+Windshield
+Čelní sklo
+
+[core 78]
+Time
+Čas
+
+[core 79]
+Ground
+Terén
+
+[core 80]
+Testing
+Testování
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Tohle dělá Next Gen Gameplay, když je jeho podpora zapnutá.
@@ -240,6 +268,18 @@ Vyžaduje volbu „Jemnější déšť a sníh“.
 [core 54]
 Only used with Weather on As the map has it.
 Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
+
+[core 71]
+Needs Free mouse in the cab on.
+Vyžaduje volbu „Volná myš v kabině“.
+
+[core 72]
+Needs Free mouse outside on.
+Vyžaduje volbu „Volná myš venku“.
+
+[core 73]
+Needs Center the cab view on.
+Vyžaduje volbu „Vystředit pohled z kabiny“.
 
 [core 56]
 Only used while your truck is shown as an arrow.

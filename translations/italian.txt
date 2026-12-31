@@ -173,6 +173,34 @@ fatto
 cancel
 annulla
 
+[core 74]
+Smoke
+Fumo
+
+[core 75]
+Picture
+Immagine
+
+[core 76]
+Truck effects
+Effetti sui camion
+
+[core 77]
+Windshield
+Parabrezza
+
+[core 78]
+Time
+Ora
+
+[core 79]
+Ground
+Terreno
+
+[core 80]
+Testing
+Test
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Se ne occupa Next Gen Gameplay finché il suo supporto è attivo.
@@ -240,6 +268,18 @@ Richiede «Pioggia e neve più fini» attivo.
 [core 54]
 Only used with Weather on As the map has it.
 Usato solo con «Meteo» su «Quello della mappa».
+
+[core 71]
+Needs Free mouse in the cab on.
+Richiede «Mouse libero in cabina» attivo.
+
+[core 72]
+Needs Free mouse outside on.
+Richiede «Mouse libero nella visuale esterna» attivo.
+
+[core 73]
+Needs Center the cab view on.
+Richiede «Centra la visuale in cabina» attivo.
 
 [core 56]
 Only used while your truck is shown as an arrow.

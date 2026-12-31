@@ -173,6 +173,34 @@ listo
 cancel
 cancelar
 
+[core 74]
+Smoke
+Humo
+
+[core 75]
+Picture
+Imagen
+
+[core 76]
+Truck effects
+Efectos en los camiones
+
+[core 77]
+Windshield
+Parabrisas
+
+[core 78]
+Time
+Hora
+
+[core 79]
+Ground
+Suelo
+
+[core 80]
+Testing
+Pruebas
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Next Gen Gameplay se encarga de esto mientras su soporte está activado.
@@ -240,6 +268,18 @@ Requiere «Lluvia y nieve más finas» activado.
 [core 54]
 Only used with Weather on As the map has it.
 Solo se usa con «Tiempo» en «El del mapa».
+
+[core 71]
+Needs Free mouse in the cab on.
+Requiere «Ratón libre en la cabina» activado.
+
+[core 72]
+Needs Free mouse outside on.
+Requiere «Ratón libre en la vista exterior» activado.
+
+[core 73]
+Needs Center the cab view on.
+Requiere «Centrar la vista de la cabina» activado.
 
 [core 56]
 Only used while your truck is shown as an arrow.

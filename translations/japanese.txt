@@ -173,6 +173,34 @@ done
 cancel
 キャンセル
 
+[core 74]
+Smoke
+煙
+
+[core 75]
+Picture
+画面
+
+[core 76]
+Truck effects
+トラックのエフェクト
+
+[core 77]
+Windshield
+フロントガラス
+
+[core 78]
+Time
+時間
+
+[core 79]
+Ground
+地面
+
+[core 80]
+Testing
+テスト
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 対応がオンの間は、Next Gen Gameplayがこれを行います。
@@ -240,6 +268,18 @@ Needs Finer rain and snow on.
 [core 54]
 Only used with Weather on As the map has it.
 「天気」が「マップのまま」のときだけ使われます。
+
+[core 71]
+Needs Free mouse in the cab on.
+「車内視点のフリーマウス」をオンにする必要があります。
+
+[core 72]
+Needs Free mouse outside on.
+「車外視点のフリーマウス」をオンにする必要があります。
+
+[core 73]
+Needs Center the cab view on.
+「車内視点を正面に戻す」をオンにする必要があります。
 
 [core 56]
 Only used while your truck is shown as an arrow.
