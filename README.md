@@ -2,6 +2,8 @@
 
 ![Gauges Overhaul](images/banner.png)
 
+**Discord: [Skoinks's Tech Emporium](https://discord.gg/5sax6hjRY)**
+
 Shows your truck's own speedometer and rev counter on the screen while you drive in the outside view. Your game files are not changed.
 It was called Exterior Gauges before version 1.2.
 
@@ -145,6 +147,10 @@ Report problems in Issues and attach `srloader.log` and `sr_dials.log` from `Doc
 - [Seat and Mirror Adjustment](https://github.com/skoinks/seat-and-mirror-adjustment): move the driver's seat and turn the mirrors
 - [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
 - [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
+
+## Credits
+
+- [joeyduquebec](https://mod.io/g/snowrunner/u/joeyduquebec): tested the gauges of every truck in the game
 
 ## Terms
 
